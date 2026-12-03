@@ -152,27 +152,47 @@ def find_event_date(text, year):
         return ""
 
 
-_tcache = {}
+_blocked = False
 
 
-def translate(text):
-    if not TRANSLATE or not text:
-        return ""
-    if text in _tcache:
-        return _tcache[text]
+def _gtx(text):
     url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
-        {"client": "gtx", "sl": "auto", "tl": "vi", "dt": "t", "q": text[:1500]})
-    out = ""
-    for attempt in range(3):
-        try:
-            data = json.loads(fetch(url, timeout=15))
-            out = "".join(seg[0] for seg in data[0] if seg and seg[0])
-            break
-        except Exception as e:  # mạng lỗi hoặc bị giới hạn: thử lại
-            print("  dịch lỗi:", e, file=sys.stderr)
-            time.sleep(2 + attempt * 3)
-    _tcache[text] = out
-    time.sleep(0.4)
+        {"client": "gtx", "sl": "ru", "tl": "vi", "dt": "t", "q": text})
+    data = json.loads(fetch(url, timeout=20))
+    return "".join(seg[0] for seg in data[0] if seg and seg[0])
+
+
+def translate_many(texts):
+    """Dịch gộp nhiều tiêu đề mỗi lần gọi (ngăn bởi dòng mới). Bị chặn thì dừng, để lần sau dịch tiếp."""
+    global _blocked
+    out = [""] * len(texts)
+    if not TRANSLATE:
+        return out
+    i = 0
+    while i < len(texts) and not _blocked:
+        chunk, size = [], 0
+        while i + len(chunk) < len(texts) and len(chunk) < 25 and size + len(texts[i + len(chunk)]) < 1800:
+            size += len(texts[i + len(chunk)]) + 1
+            chunk.append(texts[i + len(chunk)])
+        if not chunk:
+            chunk = [texts[i][:1800]]
+        for attempt in range(2):
+            try:
+                res = _gtx("\n".join(chunk)).split("\n")
+                if len(res) == len(chunk):
+                    out[i:i + len(chunk)] = [r.strip() for r in res]
+                else:  # tách dòng không khớp: dịch riêng từng tiêu đề trong nhóm này
+                    for k, t in enumerate(chunk):
+                        out[i + k] = _gtx(t).strip()
+                        time.sleep(1)
+                break
+            except Exception as e:
+                print("  dịch lỗi:", e, flush=True)
+                if "429" in str(e) and attempt == 1:
+                    _blocked = True
+                time.sleep(10)
+        i += len(chunk)
+        time.sleep(1.5)
     return out
 
 
@@ -193,12 +213,13 @@ def main():
     for hint, q in QUERIES:
         url = gnews_url(q, LOOKBACK_DAYS)
         try:
-            items = list(parse_rss(fetch(url)))
+            items = list(parse_rss(fetch(url)))[:40]
         except Exception as e:
             errors += 1
             print(f"Lỗi nguồn [{q}]: {e}", file=sys.stderr)
             continue
-        print(f"{len(items):3d} tin  <- {q}")
+        time.sleep(1)
+        print(f"{len(items):3d} tin  <- {q}", flush=True)
         for it in items:
             title = it["title"]
             text = f"{title} {it['desc']}"
@@ -232,8 +253,13 @@ def main():
             if ev:
                 e["ev"] = ev
             added.append(e)
-    for e in added:
-        e["t"] = translate(e["ru"]) or e["ru"]
+    # Dịch tiêu đề mới, kèm các tiêu đề cũ chưa dịch được ở lần trước.
+    todo = added + [e for e in entries if e.get("auto") and not e.get("tv")][:150]
+    vi = translate_many([e["ru"] for e in todo])
+    for e, v in zip(todo, vi):
+        e["t"] = v or e.get("t") or e["ru"]
+        if v:
+            e["tv"] = True
     cutoff = (now - dt.timedelta(days=KEEP_DAYS)).date().isoformat()
     entries = [e for e in entries + added if e.get("d", "") >= cutoff]
     entries.sort(key=lambda e: (e.get("d", ""), e.get("added", "")), reverse=True)

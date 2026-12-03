@@ -28,7 +28,7 @@ jobs:
       - name: Thu tin mới
         env:
           LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '3' }}
-        run: python scripts/update.py
+        run: python -u scripts/update.py
       - name: Lưu kết quả
         run: |
           git config user.name "so-tay-bot"
