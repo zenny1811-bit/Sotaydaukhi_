@@ -30,28 +30,31 @@ TRANSLATE = os.environ.get("TRANSLATE", "1") == "1"
 
 # Truy vấn Google News (tiếng Nga). Mỗi truy vấn gắn với một mục gợi ý.
 QUERIES = [
-    ("ma", "нефтяная компания купила долю OR приобрела OR продала актив нефть газ"),
-    ("ma", "сделка нефтегаз доля месторождение покупка"),
-    ("ma", "Лукойл OR Роснефть OR Новатэк OR \"Газпром нефть\" сделка доля"),
-    ("discovery", "открыто новое месторождение нефти OR газа Россия"),
-    ("discovery", "поставлено на госбаланс месторождение углеводородов"),
-    ("project", "запуск месторождения нефть газ Россия"),
-    ("project", "Зарубежнефть OR Русвьетпетро OR Petrovietnam Россия"),
-    ("policy", "НДПИ OR демпфер OR экспортная пошлина нефть правительство"),
-    ("market", "добыча нефти в России OR экспорт нефти России"),
-    ("sanctions", "санкции нефть Россия компания танкеры"),
-    ("auction_notice", "Роснедра объявили аукцион углеводородное сырье участок"),
-    ("auction_notice", "аукцион на право пользования недрами нефть газ участок"),
-    ("auction_result", "итоги аукциона участок недр нефть победитель"),
-    ("auction_result", "выиграл аукцион нефтяной участок"),
-    ("license", "лицензия на участок недр нефть получила OR переоформлена"),
-    ("revoke", "досрочное прекращение лицензии недра нефть OR газ"),
-    ("revoke", "Роснедра отозвали лицензию OR лишили лицензии"),
-    ("law", "закон о недрах изменения Минприроды недропользование"),
+    ("ma", "нефть доля сделка"),
+    ("ma", "нефтегаз приобрела OR продала OR выкупит долю"),
+    ("ma", "Лукойл OR Роснефть OR Новатэк OR \"Газпром нефть\" OR Татнефть сделка"),
+    ("discovery", "открыто месторождение нефти"),
+    ("discovery", "открыли месторождение газа"),
+    ("discovery", "госбаланс месторождение"),
+    ("project", "запуск месторождения нефть"),
+    ("project", "Зарубежнефть OR Русвьетпетро"),
+    ("policy", "НДПИ OR демпфер нефть"),
+    ("market", "добыча нефти в России"),
+    ("sanctions", "санкции российская нефть"),
+    ("auction_notice", "Роснедра аукцион"),
+    ("auction_notice", "аукцион участок недр нефть"),
+    ("auction_result", "итоги аукциона недр"),
+    ("auction_result", "выиграл аукцион участок"),
+    ("license", "лицензия участок недр"),
+    ("revoke", "прекращение лицензии недр"),
+    ("revoke", "лишили лицензии OR отозвали лицензию месторождение"),
+    ("law", "закон о недрах"),
 ]
 
 # Bộ lọc liên quan: phải có ít nhất một từ dầu khí.
-RELEVANT = re.compile(r"нефт|газ|конденсат|месторожд|недр|СПГ|НПЗ|Роснедр|углеводород|скважин|танкер|бензин|топлив|Urals|ОПЕК", re.I)
+RELEVANT = re.compile(r"нефт|газ|конденсат|месторожд|недр(?!уж)|СПГ|НПЗ|Роснедр|углеводород|скважин|танкер|бензин|топлив|Urals|ОПЕК", re.I)
+RUSSIA = re.compile(r"Росси|РФ\\b|российск|Роснедр|Минприрод|Минэнерго|Минфин|Новак|Госдум|Кремл|Путин|Urals|Арктик|Ямал|Югр|ХМАО|Сибир|Сахалин|Татарстан|Башкир|Оренбург|Самар|Коми|Ненецк|Таймыр|Якут|Иркутск|Томск|Каспи|Черного моря|Русвьетпетро|Зарубежнефт|Вьетнам", re.I)
+FOREIGN = re.compile(r"Казахстан|КМГ|Турци|Кени|Намиби|Венесуэл|Гайан|Норвеги|Ангол|Индонези|Иран|Ирак|Саудов|США(?!.*санкц)|Китай(?!.*Росси)|Узбекистан|Азербайджан|Туркмен|Ливи|Нигери|Бразили|уран", re.I)
 EXCLUDE = re.compile(r"золот|угол|угля|угольн|алмаз|медн|рудн|подземных вод|Казахстан.*аукцион|Узбекистан|Азербайджан(?!.*Лукойл)|Туркмен", re.I)
 
 # Phân loại bằng từ khóa (thứ tự ưu tiên).
@@ -93,6 +96,17 @@ MONTHS = {"января": 1, "февраля": 2, "марта": 3, "апреля
           "августа": 8, "сентября": 9, "октября": 10, "ноября": 11, "декабря": 12}
 
 
+def is_relevant(title, text):
+    if not RELEVANT.search(title) or EXCLUDE.search(text):
+        return False
+    rus_co = any(rx.search(title) for rx in COMPANIES.values())
+    if not (rus_co or RUSSIA.search(title)):
+        return False
+    if FOREIGN.search(title) and not rus_co:
+        return False
+    return True
+
+
 def fetch(url, timeout=25):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ru,en"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -124,18 +138,29 @@ def parse_rss(raw):
         yield {"title": title, "link": link, "when": when, "src": src, "desc": desc}
 
 
+def toks(s):
+    return {w[:6] for w in norm(s).split() if len(w) > 3}
+
+
+def similar(a, b):
+    return bool(a and b) and len(a & b) / len(a | b) >= 0.5
+
+
 def norm(s):
     return re.sub(r"[^0-9a-zа-яё]+", " ", s.lower()).strip()
 
 
+NGANH = {"market", "policy", "sanctions", "project", "ma", "discovery"}
+
+
 def classify(text, hint):
-    """Từ khóa trong tiêu đề quyết định; nếu chỉ khớp quy tắc chung 'project' thì dùng gợi ý của truy vấn."""
+    """Từ khóa trong tiêu đề quyết định. Không khớp gì: dùng gợi ý nếu là mục tin ngành, còn lại xếp 'market'."""
     for cat, rx in RULES:
         if rx.search(text):
-            return hint if cat == "project" else cat
-    return hint
-
-
+            if cat == "project" and hint in NGANH:
+                return hint if hint != "discovery" else "project"
+            return cat
+    return hint if hint in NGANH - {"discovery", "ma"} else "market"
 
 
 def find_event_date(text, year):
@@ -210,26 +235,37 @@ def main():
     seen_urls = {e.get("url") for e in entries}
     now = dt.datetime.now(MSK)
     added, errors = [], 0
+    since = (now - dt.timedelta(days=LOOKBACK_DAYS + 3)).date().isoformat()
+    recent_toks = [toks(e.get("ru") or e.get("t", "")) for e in entries if e.get("d", "") >= since]
     for hint, q in QUERIES:
         url = gnews_url(q, LOOKBACK_DAYS)
         try:
-            items = list(parse_rss(fetch(url)))[:40]
+            try:
+                raw = fetch(url)
+            except Exception:
+                time.sleep(15)
+                raw = fetch(url)
+            items = list(parse_rss(raw))[:40]
         except Exception as e:
             errors += 1
             print(f"Lỗi nguồn [{q}]: {e}", file=sys.stderr)
             continue
-        time.sleep(1)
+        time.sleep(3)
         print(f"{len(items):3d} tin  <- {q}", flush=True)
         for it in items:
             title = it["title"]
             text = f"{title} {it['desc']}"
-            if not RELEVANT.search(title) or EXCLUDE.search(text):
+            if not is_relevant(title, text):
                 continue
             if (now - it["when"]).days > LOOKBACK_DAYS + 1:
                 continue
             key = norm(title)[:90]
             if not key or key in seen or it["link"] in seen_urls:
                 continue
+            tk = toks(title)
+            if any(similar(tk, t) for t in recent_toks):
+                continue
+            recent_toks.append(tk)
             seen.add(key)
             seen_urls.add(it["link"])
             cat = classify(title, hint)
