@@ -187,6 +187,30 @@ def _gtx(text):
     return "".join(seg[0] for seg in data[0] if seg and seg[0])
 
 
+def _mymemory(text):
+    url = "https://api.mymemory.translated.net/get?" + urllib.parse.urlencode({"q": text[:480], "langpair": "ru|vi"})
+    data = json.loads(fetch(url, timeout=20))
+    if data.get("responseStatus") not in (200, "200"):
+        raise RuntimeError(str(data.get("responseDetails"))[:120])
+    return html.unescape(data["responseData"]["translatedText"])
+
+
+def translate_fallback(texts, out, limit=60):
+    """Dịch dự phòng qua MyMemory (miễn phí, giới hạn ký tự/ngày) cho các tiêu đề còn trống."""
+    n = 0
+    for k, t in enumerate(texts):
+        if out[k] or n >= limit:
+            continue
+        try:
+            out[k] = _mymemory(t).strip()
+            n += 1
+            time.sleep(1)
+        except Exception as e:
+            print("  dịch dự phòng lỗi:", e, flush=True)
+            break
+    print(f"  dịch dự phòng: {n} tiêu đề", flush=True)
+
+
 def translate_many(texts):
     """Dịch gộp nhiều tiêu đề mỗi lần gọi (ngăn bởi dòng mới). Bị chặn thì dừng, để lần sau dịch tiếp."""
     global _blocked
@@ -218,6 +242,8 @@ def translate_many(texts):
                 time.sleep(10)
         i += len(chunk)
         time.sleep(1.5)
+    if TRANSLATE and not all(out):
+        translate_fallback(texts, out)
     return out
 
 
