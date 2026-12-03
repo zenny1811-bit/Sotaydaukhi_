@@ -1,0 +1,253 @@
+#!/usr/bin/env python3
+"""Thu tin hàng ngày cho Sổ tay dầu khí Nga.
+
+Chỉ dùng thư viện chuẩn của Python. Nguồn: Google News RSS (tiếng Nga)
+theo các truy vấn chủ đề, cộng thêm RSS trực tiếp nếu có. Mỗi tin được
+phân loại bằng từ khóa, dịch tiêu đề sang tiếng Việt bằng dịch máy, rồi
+ghi vào data/entries.json (không trùng lặp).
+"""
+import datetime as dt
+import email.utils
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data", "entries.json")
+META = os.path.join(ROOT, "data", "meta.json")
+UA = "Mozilla/5.0 (compatible; so-tay-dau-khi-bot/1.0)"
+MSK = dt.timezone(dt.timedelta(hours=3))
+LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "3"))
+KEEP_DAYS = 3 * 365
+TRANSLATE = os.environ.get("TRANSLATE", "1") == "1"
+
+# Truy vấn Google News (tiếng Nga). Mỗi truy vấn gắn với một mục gợi ý.
+QUERIES = [
+    ("ma", "нефтяная компания купила долю OR приобрела OR продала актив нефть газ"),
+    ("ma", "сделка нефтегаз доля месторождение покупка"),
+    ("ma", "Лукойл OR Роснефть OR Новатэк OR \"Газпром нефть\" сделка доля"),
+    ("discovery", "открыто новое месторождение нефти OR газа Россия"),
+    ("discovery", "поставлено на госбаланс месторождение углеводородов"),
+    ("project", "запуск месторождения нефть газ Россия"),
+    ("project", "Зарубежнефть OR Русвьетпетро OR Petrovietnam Россия"),
+    ("policy", "НДПИ OR демпфер OR экспортная пошлина нефть правительство"),
+    ("market", "добыча нефти в России OR экспорт нефти России"),
+    ("sanctions", "санкции нефть Россия компания танкеры"),
+    ("auction_notice", "Роснедра объявили аукцион углеводородное сырье участок"),
+    ("auction_notice", "аукцион на право пользования недрами нефть газ участок"),
+    ("auction_result", "итоги аукциона участок недр нефть победитель"),
+    ("auction_result", "выиграл аукцион нефтяной участок"),
+    ("license", "лицензия на участок недр нефть получила OR переоформлена"),
+    ("revoke", "досрочное прекращение лицензии недра нефть OR газ"),
+    ("revoke", "Роснедра отозвали лицензию OR лишили лицензии"),
+    ("law", "закон о недрах изменения Минприроды недропользование"),
+]
+
+# Bộ lọc liên quan: phải có ít nhất một từ dầu khí.
+RELEVANT = re.compile(r"нефт|газ|конденсат|месторожд|недр|СПГ|НПЗ|Роснедр|углеводород|скважин|танкер|бензин|топлив|Urals|ОПЕК", re.I)
+EXCLUDE = re.compile(r"золот|угол|угля|угольн|алмаз|медн|рудн|подземных вод|Казахстан.*аукцион|Узбекистан|Азербайджан(?!.*Лукойл)|Туркмен", re.I)
+
+# Phân loại bằng từ khóa (thứ tự ưu tiên).
+RULES = [
+    ("revoke", r"прекращ\w* (прав|лиценз)|отозва\w* лиценз|лиши\w* лиценз|аннулир|приостанов\w* лиценз|изъят"),
+    ("auction_result", r"итог\w* аукцион|выиграл\w* аукцион|победител|аукцион .*(достал|ушел|выигра)|приобрел\w* .*на аукцион"),
+    ("auction_notice", r"объяв\w* аукцион|проведет аукцион|выстав\w* на аукцион|прием заявок|аукцион\w* по участк|аукцион на право"),
+    ("license", r"лиценз|переоформ"),
+    ("law", r"закон|приказ Минприроды|постановлени|Госдум\w* .*недр|поправк\w* .*недр"),
+    ("discovery", r"открыт\w* .*месторожд|открыл\w* .*месторожд|новое месторожд|госбаланс|прирост запас|запас\w* .*увелич"),
+    ("ma", r"сделк|доля|долю|долей|акци\w* .*(купи|прода|выкуп)|приобрет|покупк|продаж\w* актив|слиян|поглощ|выкуп"),
+    ("sanctions", r"санкци|OFAC|SDN|теневой флот|потолок цен"),
+    ("policy", r"НДПИ|демпфер|пошлин|налог|Минфин|Минэнерго|правительств|Новак"),
+    ("market", r"цен\w* на нефть|Urals|Brent|экспорт|добыч\w* нефти|бензин|биржев|ОПЕК"),
+    ("project", r"запуск|ввод|месторожд|скважин|бурени|СПГ|НПЗ|проект"),
+]
+RULES = [(c, re.compile(p, re.I)) for c, p in RULES]
+
+COMPANIES = {
+    "Rosneft": r"Роснефт", "Gazprom Neft": r"Газпром нефт", "Gazprom": r"Газпром(?! нефт)",
+    "Lukoil": r"Лукойл|ЛУКОЙЛ", "Novatek": r"Новатэк|НОВАТЭК", "Surgutneftegas": r"Сургутнефтегаз",
+    "Tatneft": r"Татнефт", "Bashneft": r"Башнефт", "Zarubezhneft": r"Зарубежнефт", "Rusvietpetro": r"Русвьетпетро",
+    "Petrovietnam": r"Петровьетнам|Petrovietnam|PetroVietnam", "RussNeft": r"РуссНефт|Русснефт", "Slavneft": r"Славнефт",
+    "Neftisa": r"Нефтиса", "Transneft": r"Транснефт", "Rosnedra": r"Роснедр", "Minprirody": r"Минприрод",
+    "Minenergo": r"Минэнерго", "Independent Oil & Gas (NNK)": r"ННК|Независимая нефтегазовая", "RITEK": r"РИТЭК",
+    "Arctic LNG 2": r"Арктик СПГ", "Sakhalin": r"Сахалин-[12]", "KTK (CPC)": r"КТК|Каспийский трубопроводный",
+}
+COMPANIES = {k: re.compile(v) for k, v in COMPANIES.items()}
+REGIONS = {
+    "KhMAO": r"ХМАО|Югр|Ханты", "YaNAO": r"ЯНАО|Ямал", "NAO": r"НАО|Ненецк", "Komi": r"Коми",
+    "Tatarstan": r"Татарстан", "Bashkortostan": r"Башкир", "Samara": r"Самар", "Orenburg": r"Оренбург",
+    "Tomsk": r"Томск", "Irkutsk": r"Иркутск", "Krasnoyarsk": r"Красноярск|Таймыр", "Yakutia": r"Якут|Саха",
+    "Sakhalin": r"Сахалин", "Volgograd": r"Волгоград", "Astrakhan": r"Астрахан", "Perm": r"Пермск|Прикамь",
+    "Udmurtia": r"Удмурт", "Arctic shelf": r"шельф|Карском|Печорском|Баренцев", "Black Sea": r"Черного моря|Черном море",
+    "Caspian": r"Каспи", "Orenburg": r"Оренбург", "Tyumen": r"Тюмен",
+}
+REGIONS = {k: re.compile(v) for k, v in REGIONS.items()}
+MONTHS = {"января": 1, "февраля": 2, "марта": 3, "апреля": 4, "мая": 5, "июня": 6, "июля": 7,
+          "августа": 8, "сентября": 9, "октября": 10, "ноября": 11, "декабря": 12}
+
+
+def fetch(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ru,en"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def gnews_url(q, days):
+    q = f"{q} when:{days}d"
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q, "hl": "ru", "gl": "RU", "ceid": "RU:ru"})
+
+
+def parse_rss(raw):
+    root = ET.fromstring(raw)
+    for it in root.iter("item"):
+        title = html.unescape((it.findtext("title") or "").strip())
+        link = (it.findtext("link") or "").strip()
+        pub = it.findtext("pubDate") or ""
+        src_el = it.find("source")
+        src = (src_el.text or "").strip() if src_el is not None else ""
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+        desc = re.sub(r"\s+", " ", desc).strip()
+        if src and title.endswith(" - " + src):
+            title = title[: -len(src) - 3].strip()
+        try:
+            when = email.utils.parsedate_to_datetime(pub).astimezone(MSK)
+        except Exception:
+            when = dt.datetime.now(MSK)
+        yield {"title": title, "link": link, "when": when, "src": src, "desc": desc}
+
+
+def norm(s):
+    return re.sub(r"[^0-9a-zа-яё]+", " ", s.lower()).strip()
+
+
+def classify(text, hint):
+    """Từ khóa trong tiêu đề quyết định; nếu chỉ khớp quy tắc chung 'project' thì dùng gợi ý của truy vấn."""
+    for cat, rx in RULES:
+        if rx.search(text):
+            return hint if cat == "project" else cat
+    return hint
+
+
+
+
+def find_event_date(text, year):
+    m = re.search(r"(\d{1,2})\s+(" + "|".join(MONTHS) + r")(?:\s+(\d{4}))?", text, re.I)
+    if not m:
+        m2 = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", text)
+        if not m2:
+            return ""
+        return f"{m2.group(3)}-{m2.group(2)}-{m2.group(1)}"
+    d, mon, y = int(m.group(1)), MONTHS[m.group(2).lower()], int(m.group(3) or year)
+    try:
+        return dt.date(y, mon, d).isoformat()
+    except ValueError:
+        return ""
+
+
+_tcache = {}
+
+
+def translate(text):
+    if not TRANSLATE or not text:
+        return ""
+    if text in _tcache:
+        return _tcache[text]
+    url = "https://translate.googleapis.com/translate_a/single?" + urllib.parse.urlencode(
+        {"client": "gtx", "sl": "auto", "tl": "vi", "dt": "t", "q": text[:1500]})
+    out = ""
+    for attempt in range(3):
+        try:
+            data = json.loads(fetch(url, timeout=15))
+            out = "".join(seg[0] for seg in data[0] if seg and seg[0])
+            break
+        except Exception as e:  # mạng lỗi hoặc bị giới hạn: thử lại
+            print("  dịch lỗi:", e, file=sys.stderr)
+            time.sleep(2 + attempt * 3)
+    _tcache[text] = out
+    time.sleep(0.4)
+    return out
+
+
+def load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def main():
+    entries = load(DATA, [])
+    seen = {norm(e.get("ru") or e.get("t", ""))[:90] for e in entries}
+    seen_urls = {e.get("url") for e in entries}
+    now = dt.datetime.now(MSK)
+    added, errors = [], 0
+    for hint, q in QUERIES:
+        url = gnews_url(q, LOOKBACK_DAYS)
+        try:
+            items = list(parse_rss(fetch(url)))
+        except Exception as e:
+            errors += 1
+            print(f"Lỗi nguồn [{q}]: {e}", file=sys.stderr)
+            continue
+        print(f"{len(items):3d} tin  <- {q}")
+        for it in items:
+            title = it["title"]
+            text = f"{title} {it['desc']}"
+            if not RELEVANT.search(title) or EXCLUDE.search(text):
+                continue
+            if (now - it["when"]).days > LOOKBACK_DAYS + 1:
+                continue
+            key = norm(title)[:90]
+            if not key or key in seen or it["link"] in seen_urls:
+                continue
+            seen.add(key)
+            seen_urls.add(it["link"])
+            cat = classify(title, hint)
+            ev = find_event_date(text, now.year) if cat == "auction_notice" else ""
+            if ev and ev < now.date().isoformat():
+                ev = ""
+            e = {
+                "id": it["when"].strftime("%Y-%m-%d") + "-" + hashlib.md5(key.encode()).hexdigest()[:8],
+                "d": it["when"].strftime("%Y-%m-%d"),
+                "cat": cat,
+                "t": "",
+                "s": "",
+                "ru": title,
+                "co": [k for k, rx in COMPANIES.items() if rx.search(text)],
+                "reg": ", ".join(k for k, rx in REGIONS.items() if rx.search(text)),
+                "src": it["src"] or "Google News",
+                "url": it["link"] if it["link"].startswith("https://") else "",
+                "auto": True,
+                "added": now.isoformat(timespec="seconds"),
+            }
+            if ev:
+                e["ev"] = ev
+            added.append(e)
+    for e in added:
+        e["t"] = translate(e["ru"]) or e["ru"]
+    cutoff = (now - dt.timedelta(days=KEEP_DAYS)).date().isoformat()
+    entries = [e for e in entries + added if e.get("d", "") >= cutoff]
+    entries.sort(key=lambda e: (e.get("d", ""), e.get("added", "")), reverse=True)
+    os.makedirs(os.path.dirname(DATA), exist_ok=True)
+    with open(DATA, "w", encoding="utf-8") as f:
+        json.dump(entries, f, ensure_ascii=False, indent=0)
+    meta = {"last": now.isoformat(timespec="seconds"), "added": len(added), "total": len(entries),
+            "source_errors": errors}
+    with open(META, "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+    print(f"Thêm {len(added)} tin mới, tổng {len(entries)}; nguồn lỗi: {errors}/{len(QUERIES)}")
+    if errors == len(QUERIES):
+        sys.exit("Không nguồn nào truy cập được.")
+
+
+if __name__ == "__main__":
+    main()

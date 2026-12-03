@@ -1,0 +1,210 @@
+[
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "ma",
+"co": [
+"Lukoil",
+"KTK (CPC)"
+],
+"d": "2026-12-02",
+"imp": 3,
+"reg": "Nga / Kazakhstan",
+"ru": "Путин разрешил ЛУКОЙЛу выкупить доли в КТК и «ЛУКОЙЛ-Аик»",
+"s": "Sắc lệnh công bố ngày 2/12/2026 cho phép Lukoil (công ty mẹ) mua lại 12,5% cổ phần CTCP KTK-R (đường ống Caspian, ~80% dầu xuất khẩu Kazakhstan qua Novorossiysk) từ Lukoil International GmbH (Áo), và 49% ООО Lukoil-AIK (khai thác mỏ Kogalym, Tây Siberia) từ Lukoil Israel Ltd (Síp). Đây là bước chuẩn bị để giữ các tài sản này ở Nga trước khi bán Lukoil International cho nhóm Eldridge. Giá mua không được công bố.",
+"src": "Kommersant",
+"t": "Putin cho phép Lukoil mua lại 12,5% KTK-R và 49% Lukoil-AIK từ các công ty con nước ngoài",
+"url": "https://www.kommersant.ru/doc/9148297",
+"id": "2026-12-02-lukoil-ktk-aik",
+"sr": "Указ от 2 декабря 2026 г. разрешает ЛУКОЙЛу выкупить 12,5% АО «КТК-Р» у Lukoil International GmbH (Австрия) и 49% ООО «ЛУКОЙЛ-АИК» (Когалым, Западная Сибирь) у Lukoil Israel Ltd (Кипр). Шаг связан с продажей Lukoil International консорциуму Eldridge. Цена не раскрывается."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "market",
+"co": [
+"Gazprom Neft",
+"Rosneft"
+],
+"d": "2026-12-01",
+"imp": 2,
+"reg": "Toàn quốc",
+"ru": "«Газпром нефть» вернула лимиты на продажу бензина на АЗС",
+"s": "Diesel không bị giới hạn. Rosneft đã áp dụng giới hạn tương tự ở Moskva, St. Petersburg và tỉnh Leningrad trong tháng 11. Nguyên nhân: các cuộc tấn công vào nhà máy lọc dầu; Rystad ước lượng dầu thô đưa vào chế biến cuối tháng 11 chỉ 2,6–2,7 triệu thùng/ngày, thấp nhất 20 năm. Phó Thủ tướng Novak (29/11) thừa nhận thiếu nhiên liệu, chính phủ tăng nhập khẩu và hoãn bảo dưỡng định kỳ NMLD. Giá xăng trung bình 23/11: 74,41 rúp/lít (+15,4% từ đầu năm).",
+"src": "The Moscow Times",
+"t": "Gazprom Neft giới hạn lượng xăng bán ra trên toàn quốc: 60 lít/khách, 40 lít ở trạm tự động",
+"url": "https://www.themoscowtimes.com/2026/12/01/gazprom-neft-reinstates-fuel-purchase-limits-at-its-gas-stations-a812423",
+"id": "2026-12-01-gpn-fuel-limits",
+"sr": "Лимит 60 л на клиента, 40 л на автоматических АЗС; на дизель ограничений нет. В ноябре аналогичные лимиты ввела «Роснефть» в Москве, Петербурге и Ленобласти. Причина: удары по НПЗ; по оценке Rystad, переработка упала до 2,6–2,7 млн барр./сут. Средняя цена бензина на 23.11: 74,41 руб./л (+15,4% с начала года)."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "ma",
+"co": [
+"Lukoil",
+"Eldridge"
+],
+"d": "2026-11-25",
+"imp": 3,
+"reg": "Quốc tế",
+"ru": "Лукойл продаст свои международные активы за $10 млрд в виде своих акций",
+"s": "Danh mục ở 11 nước, ~350 nghìn thùng/ngày (mỏ ở Azerbaijan, Kazakhstan; nhà máy lọc dầu ở Hà Lan, Bulgaria, Romania; mạng trạm xăng kể cả ở Mỹ). Thanh toán bằng hoán đổi chứng khoán Lukoil trị giá 10 tỷ USD, giữ ký quỹ tại UAE; nguồn tin định giá danh mục ~16 tỷ USD. Liên danh có DFC (Mỹ), Xtellus Partners, Catena (Abu Dhabi). Cần OFAC phê duyệt, hoàn tất có thể mất tới 1 năm. Trước đó thương vụ với Gunvor không được Bộ Tài chính Mỹ duyệt, thỏa thuận với Carlyle hết hạn cuối tháng 7/2026.",
+"src": "ProFinance / Reuters",
+"t": "Lukoil ký thỏa thuận bán tài sản quốc tế cho liên danh do tỷ phú Mỹ Todd Boehly (Eldridge) dẫn dắt",
+"url": "https://www.profinance.ru/live/2026-11-25/1001097-lukoyl-prodast-svoi-mezhdunarodnye-aktivy-za-10",
+"id": "2026-11-25-lukoil-eldridge",
+"sr": "Портфель в 11 странах (~350 тыс. барр./сут): месторождения в Азербайджане и Казахстане, НПЗ в Нидерландах, Болгарии, Румынии, сеть АЗС. Оплата обменом бумаг ЛУКОЙЛа на $10 млрд с хранением на эскроу в ОАЭ; оценка портфеля около $16 млрд. В консорциуме DFC, Xtellus Partners, Catena. Нужно одобрение OFAC, закрытие до года."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "policy",
+"co": [],
+"d": "2026-11-19",
+"imp": 2,
+"reg": "Toàn quốc",
+"ru": "Дума во II чтении продлила на 2029 год скидку Urals/Brent при расчете топливного демпфера",
+"s": "Hệ số này làm giảm khoản ngân sách trả cho các công ty dầu theo cơ chế damper. Mốc đưa hệ số về 0 dời từ 1/1/2029 sang 1/1/2030; dự kiến tăng thu ngân sách 422,8 tỷ rúp (2027) và 493 tỷ rúp (2028). Giá chuẩn nội địa AI-92: 66.350 rúp/tấn (2027), 69.000 (2028), 71.750 (2029); diesel 62.800 / 65.300 / 67.900.",
+"src": "Interfax",
+"t": "Duma kéo dài hệ số chiết khấu Urals/Brent trong công thức 'damper' nhiên liệu đến hết 2029",
+"url": "https://www.interfax.ru/russia/1130165",
+"id": "2026-11-19-damper",
+"sr": "Обнуление коэффициента перенесено с 1.01.2029 на 1.01.2030; ожидаемый доп. доход бюджета 422,8 млрд руб. (2027) и 493 млрд руб. (2028). Нормативная цена АИ-92: 66 350 / 69 000 / 71 750 руб./т (2027–2029); дизель 62 800 / 65 300 / 67 900."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "policy",
+"co": [
+"Gazprom",
+"Novatek"
+],
+"d": "2026-11-19",
+"imp": 2,
+"reg": "Toàn quốc",
+"ru": "Перераспределение НДПИ между \"Газпромом\" и независимыми производителями газа прошло II чтение",
+"s": "Khoản khấu trừ NDPI 5,5 tỷ rúp/tháng cho công ty con của Gazprom (giấy phép ở Yamal) giữ đến 31/7/2029, sau đó tăng lên 8 tỷ rúp/tháng từ 1/8/2029. Phụ thu NDPI với nhà sản xuất khí độc lập giữ 11% đến 31/7/2029, rồi tăng lên 14%. Lịch hiện hành: phụ thu 5% từ 1/11/2026, 8% từ 1/8/2027, 11% từ 1/8/2028.",
+"src": "Interfax",
+"t": "Duma thông qua lần 2: kéo dài khấu trừ thuế NDPI cho Gazprom và phụ thu với nhà sản xuất khí độc lập",
+"url": "https://www.interfax.ru/russia/1130211",
+"id": "2026-11-19-ndpi-gazprom",
+"sr": "Вычет по НДПИ 5,5 млрд руб./мес. для дочки «Газпрома» (лицензия на Ямале) сохраняется до 31.07.2029, затем 8 млрд руб./мес. Надбавка для независимых производителей газа: 11% до 31.07.2029, затем 14%."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "sanctions",
+"co": [
+"Novatek"
+],
+"d": "2026-11-08",
+"imp": 2,
+"reg": "Gydan, YaNAO",
+"ru": "Отгрузки на танкеры с подсанкционного проекта Арктик СПГ 2 в 2026 году",
+"s": "Theo LSEG, 57 chuyến hàng đã tới cảng Beihai LNG (Trung Quốc), kể cả hàng trung chuyển qua kho nổi Saam (Murmansk) và Koryak (Kamchatka). Tàu Arctic Metagaz bị hư hại do drone ngày 19/2. Chuyến gần nhất: tàu Konstantin Posiet nhận hàng ngày 8/11.",
+"src": "The Moscow Times",
+"t": "Arctic LNG 2 (bị trừng phạt) đã xuất khoảng 4,1 triệu tấn LNG từ đầu năm 2026",
+"url": "https://ru.themoscowtimes.com/2026/11/09/factbox-otgruzki-na-tankery-s-podsanktsionnogo-proekta-arktik-spg-2-v-2026-godu-a210768",
+"id": "2026-11-08-arctic-lng2",
+"sr": "По данным LSEG, 57 партий доставлено на терминал Beihai LNG (Китай), включая перевалку через ПХРГ Saam (Мурманск) и Koryak (Камчатка). Последняя отгрузка: танкер «Константин Посьет», 8 ноября."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "discovery",
+"co": [
+"Minprirody"
+],
+"d": "2026-09-03",
+"imp": 1,
+"reg": "Toàn quốc",
+"ru": "Минприроды РФ: в РФ открыли 162 новых месторождения с начала года",
+"s": "Thứ trưởng Tài nguyên Dmitry Tetenkin công bố tại Diễn đàn Kinh tế phương Đông. Trong số được nêu tên có mỏ khí condensate mang tên Grigoriev ở YaNAO. Kết quả cả năm sẽ được tổng kết cuối năm.",
+"src": "Mail.ru / TASS",
+"t": "162 mỏ khoáng sản mới được đưa vào bảng cân đối quốc gia từ đầu năm 2026",
+"url": "https://news.mail.ru/economics/72218335/",
+"id": "2026-09-03-162-fields",
+"sr": "Замминистра природных ресурсов Дмитрий Тетенкин на ВЭФ. Среди названных: газоконденсатное месторождение им. Григорьева в ЯНАО. Итоги года подведут в конце года."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "law",
+"co": [
+"Rosnedra"
+],
+"d": "2026-09-01",
+"imp": 3,
+"reg": "Toàn quốc",
+"ru": "Недропользование с 1 сентября 2026: обзор ключевых изменений",
+"s": "Rosnedra nêu lý do: 9 năm cơ chế này không mang lại phát hiện dầu khí nào. Giấy phép cấp trước 1/9/2026 vẫn hiệu lực. Rosnedra sẽ công bố danh mục lô cho thăm dò và cấp qua đấu giá, đang chuẩn bị hơn 100 lô cho đấu giá năm 2027. Yêu cầu chặt hơn khi cấp/chuyển giấy phép: chứng minh nhân lực, thiết bị, dự toán chi phí và nguồn tài chính.",
+"src": "vnedra.ru",
+"t": "Từ 1/9/2026: bãi bỏ nguyên tắc cấp phép theo đơn ('заявительный принцип') với dầu khí, chuyển sang danh mục + đấu giá",
+"url": "https://www.vnedra.ru/zakonodatelstvo/nedropolzovanie-izmeneniya-zakonodatelstva-s-1-sentyabrya-2026-goda-32444/",
+"id": "2026-09-01-law-nedra",
+"sr": "Заявительный принцип для УВС отменён: за 9 лет он не дал ни одного открытия. Лицензии, выданные до 1.09.2026, сохраняются. Роснедра будут публиковать перечни участков и выдавать их через аукционы; к 2027 г. готовят более 100 участков. Ужесточены требования к заявителям."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "discovery",
+"co": [
+"Minprirody"
+],
+"d": "2026-08-27",
+"imp": 2,
+"reg": "YaNAO; Orenburg",
+"ru": "Крупные газовые залежи найдены в 2026 году на Ямале",
+"s": "Bộ trưởng Tài nguyên Kozlov công bố, xếp loại mỏ lớn. Cùng đợt còn có mỏ dầu khí condensate Pugachev (tỉnh Orenburg) 5,4 tỷ m³ khí (loại trung bình).",
+"src": "nprom.online",
+"t": "Phát hiện mỏ khí condensate mang tên N.I. Grigoriev ở YaNAO, trữ lượng 50,2 tỷ m³ khí",
+"url": "https://nprom.online/news/krupnoye-myestorozhdyeneeye-gaza-2026-god-yamal/",
+"id": "2026-08-27-grigoriev",
+"sr": "Объявил министр Козлов; месторождение отнесено к крупным (50,2 млрд м³ газа). Также открыто Пугачёвское месторождение (Оренбургская обл.), 5,4 млрд м³."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "project",
+"co": [
+"Gazprom",
+"Lukoil"
+],
+"d": "2026-08-18",
+"imp": 2,
+"reg": "Khu tự trị Nenets (NAO)",
+"ru": "«Газпром» и «ЛУКОЙЛ» готовят запуск Лаявожского месторождения в НАО",
+"s": "Mỏ Layavozh và Vaneyvis: tài nguyên thu hồi ~27,4 triệu tấn hydrocarbon lỏng và 225,3 tỷ m³ khí; Gazprom dự kiến đỉnh khai thác tới 10 tỷ m³/năm. Đầu tư ~200 tỷ rúp. Lukoil-Komi đưa cụm Komandishor vào khai thác từ tháng 9/2026.",
+"src": "Oil.Эксперт / Interfax",
+"t": "Gazprom và Lukoil chuẩn bị đưa mỏ Layavozh (NAO) vào khai thác trong năm 2026",
+"url": "https://www.oilexp.ru/news/russia/gazprom-i-lukojl-gotovyat-zapusk-layavozhskogo-mestorozhdeniya-v-nao/353154/",
+"id": "2026-08-18-layavozh",
+"sr": "Лаявожское и Ванейвисское: ~27,4 млн т жидких УВ и 225,3 млрд м³ газа; полка добычи до 10 млрд м³/год. Инвестиции ~200 млрд руб. «ЛУКОЙЛ-Коми» запускает Командиширскую группу с сентября 2026 г."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "auction_result",
+"co": [
+"Lukoil",
+"RITEK"
+],
+"d": "2026-06-10",
+"imp": 1,
+"reg": "Samara",
+"ru": "РИТЭК поднял стоимость Восточно-Каревского нефтяного участка с 42 до 207 млн рублей",
+"s": "Giá khởi điểm 42,3 triệu rúp, giá trúng 207,4 triệu rúp sau 39 bước nâng giá. Đối thủ: ООО Volgo-Vyatskaya NK (Udmurtia). Lô nằm ở huyện Elkhovsky và Krasnoyarsky.",
+"src": "Волга Ньюс",
+"t": "RITEK (Lukoil) thắng đấu giá lô dầu Vostochno-Karevsky, tỉnh Samara, giá tăng gần 5 lần",
+"url": "https://volga.news/article/793345.html",
+"id": "2026-06-10-vostochno-karevsky",
+"sr": "Стартовый платёж 42,3 млн руб., итоговый 207,4 млн руб. после 39 шагов. Конкурент: ООО «Волго-Вятская НК» (Удмуртия). Елховский и Красноярский районы."
+},
+{
+"added": "2026-12-03T11:15:00Z",
+"cat": "discovery",
+"co": [
+"Gazprom Neft"
+],
+"d": "2026-02-11",
+"imp": 3,
+"reg": "YaNAO",
+"ru": "«Газпром нефть» открыла на Ямале крупнейшее за 30 лет месторождение нефти",
+"s": "Trữ lượng thu hồi khoảng 55 triệu tấn dầu, được đánh giá là phát hiện quan trọng nhất trong vùng sau ba thập kỷ.",
+"src": "RBC",
+"t": "Gazprom Neft công bố mỏ dầu mang tên A. Kontorovich ở Bắc Cực YaNAO, lớn nhất 30 năm qua",
+"url": "https://www.rbc.ru/rbcfreenews/698c44929a7947cf88d7acd1",
+"id": "2026-02-11-kontorovich",
+"sr": "Извлекаемые запасы около 55 млн т нефти; крупнейшее открытие в регионе за три десятилетия."
+}
+]

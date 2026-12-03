@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sổ tay dầu khí Nga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a daily industry logbook, calm and exact, like a central bank bulletin.
+   IDEA: a bound ledger: each day is a dated page, entries stamped by kind.
+   PICTURE: the dated timeline itself, large hanging dates, with a stamp per entry.
+   COLOUR and TYPE: white, ink #14161a, deep teal #0b5d63, rust stamp for revocations; Libre Caslon + Inter.
+   LAYOUT: title band with key counts, tabs, then two-thirds timeline, one-third upcoming calendar. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7ecec);--mute:light-dark(#5b6168,#9aa7a8);--rule:light-dark(#dfe3e6,#24313a);--teal:light-dark(#0b5d63,#5cc0c6);--tealbg:light-dark(#e8f2f2,#12282b);--red:light-dark(#a3321c,#f08a70);--redbg:light-dark(#fbece8,#2e1915);--gold:light-dark(#8a6a12,#e0c060);--goldbg:light-dark(#f7f0dc,#2a2414);--card:light-dark(#f7f8f9,#121c20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;margin:0;text-wrap:balance}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--teal);color:light-dark(#fff,#0d1416);padding-bottom:28px}
+header h1{font-size:clamp(32px,5vw,48px);line-height:1.05}
+header p{margin:8px 0 0;max-width:62ch;opacity:.9}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:24px;background:light-dark(rgba(255,255,255,.25),rgba(0,0,0,.25))}
+.kpi{background:var(--teal);padding:12px 16px 12px 0}
+.kpi b{display:block;font:400 clamp(26px,3.4vw,36px)/1.1 "Libre Caslon Text",serif}
+.kpi span{font-size:13px;opacity:.85}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav.tabs a{flex:none;padding:14px 14px 12px;color:var(--mute);text-decoration:none;font-weight:500;border-bottom:3px solid transparent;min-height:44px}
+nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--teal)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+input[type=search],select{font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1 1 260px}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+button{font:500 14px Inter,sans-serif;min-height:40px;padding:8px 14px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--teal);color:light-dark(#fff,#0d1416);border-color:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.chips button{min-height:36px;padding:6px 12px;border-radius:18px}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.day{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;border-top:1px solid var(--rule);padding:18px 0}
+.date{font-family:"Libre Caslon Text",serif;line-height:1}
+.date b{display:block;font-size:34px;font-weight:400}
+.date span{font-size:13px;color:var(--mute)}
+.entry{padding:0 0 18px}
+.entry+.entry{border-top:1px dashed var(--rule);padding-top:16px}
+.stamp{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:3px;background:var(--tealbg);color:var(--teal);margin-right:8px;white-space:nowrap}
+.stamp.r{background:var(--redbg);color:var(--red)}.stamp.g{background:var(--goldbg);color:var(--gold)}
+.entry h3{font-size:20px;line-height:1.3;margin:8px 0 6px}
+.entry p{margin:0 0 8px;max-width:70ch}
+.ru{font-size:14px;color:var(--mute);font-style:italic}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);align-items:center}
+.meta a{color:var(--teal)}
+.co{cursor:pointer;text-decoration:underline dotted;background:none;border:0;padding:0;min-height:0;font:inherit;color:inherit}
+.star{border:0;background:none;font-size:18px;min-height:32px;padding:0 6px;color:var(--mute)}
+.star[aria-pressed=true]{color:var(--gold);background:none}
+aside h2{font-size:24px;margin-bottom:10px}
+aside section{margin-bottom:32px}
+.cal{list-style:none;margin:0;padding:0}
+.cal li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.cal b{font:400 22px/1 "Libre Caslon Text",serif;color:var(--teal)}
+.cal small{display:block;color:var(--mute);font-size:13px}
+.bars div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:14px;padding:3px 0}
+.bars i{display:block;height:10px;background:var(--teal);border-radius:2px}
+.bars em{font-style:normal;text-align:right;color:var(--mute)}
+.note{background:var(--card);border-left:3px solid var(--teal);padding:12px 14px;font-size:14px;color:var(--mute)}
+.empty{padding:40px 0;color:var(--mute)}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+footer ul{columns:2;padding-left:18px}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.day{grid-template-columns:minmax(0,1fr);gap:8px}.date b{display:inline;font-size:24px;margin-right:8px}footer ul{columns:1}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1 data-i="title">Sổ tay dầu khí Nga</h1>
+  <p data-i="intro">Nhật ký hàng ngày về ngành dầu khí Liên bang Nga: mua bán, sáp nhập, phát hiện mới, dự án, chính sách; cùng thông báo giấy phép, đấu giá và thu hồi lô mỏ. Tóm tắt bằng tiếng Việt, kèm tiêu đề gốc và nguồn.</p>
+  <div class="kpis">
+    <div class="kpi"><b id="k1">–</b><span data-i="k1">tin trong 7 ngày qua</span></div>
+    <div class="kpi"><b id="k2">–</b><span data-i="k2">đấu giá, hạn sắp tới</span></div>
+    <div class="kpi"><b id="k3">–</b><span data-i="k3">giao dịch M&amp;A năm nay</span></div>
+    <div class="kpi"><b id="k4">–</b><span id="k4l" data-i="k4">lần cập nhật gần nhất</span></div>
+  </div>
+</div></header>
+
+<nav class="tabs" aria-label="Phần"><div class="wrap">
+  <a href="#tin-nganh" data-v="nganh" data-i="t1">Tin ngành</a>
+  <a href="#giay-phep" data-v="gp" data-i="t2">Giấy phép &amp; đấu giá</a>
+  <a href="#tat-ca" data-v="all" data-i="t3">Tất cả</a>
+  <button id="lang" style="margin:auto 0 auto auto;flex:none" aria-label="Ngôn ngữ / Язык">VI · RU</button>
+</div></nav>
+
+<main class="band"><div class="wrap grid">
+  <div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Tìm công ty, mỏ, vùng, từ khóa (Việt hoặc Nga)" aria-label="Tìm kiếm">
+      <select id="range" aria-label="Khoảng thời gian">
+        <option value="7" data-i="r7">7 ngày</option><option value="30" data-i="r30">30 ngày</option><option value="365" data-i="r365">12 tháng</option><option value="0" data-i="r0">Toàn bộ</option>
+      </select>
+      <button id="starOnly" aria-pressed="false" data-i="star">Chỉ tin đã đánh dấu</button>
+      <button id="copy">Sao chép bảng (Excel)</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="status" class="note">Đang tải sổ tay…</div>
+    <div id="list"></div>
+  </div>
+  <aside>
+    <section><h2 data-i="cal">Lịch sắp tới</h2><ul class="cal" id="cal"></ul></section>
+    <section><h2 data-i="cos">Công ty được nhắc nhiều</h2><div class="bars" id="cos"></div></section>
+    <section class="note" data-i="note">Sổ tay tự cập nhật mỗi sáng lúc 7:43 giờ Moskva bằng GitHub Actions: thu tin từ Google News (tiếng Nga), phân loại theo từ khóa và dịch máy tiêu đề sang tiếng Việt. Mục ghi “dịch tự động” chưa được biên tập; hãy mở nguồn gốc trước khi dùng chính thức.</section>
+  </aside>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <h3 data-i="src">Nguồn theo dõi</h3>
+  <ul>
+    <li>Google News tiếng Nga, 18 truy vấn chủ đề: M&amp;A, phát hiện mới, đấu giá, giấy phép, thu hồi, pháp lý…</li><li>Rosnedra (rosnedra.gov.ru) qua tin báo chí: thông báo và kết quả đấu giá, thu hồi giấy phép</li>
+    <li>Bộ Tài nguyên Nga, Chính phủ, Duma: văn bản pháp lý, thuế</li>
+    <li>Interfax, TASS, RIA, Kommersant, Vedomosti, RBC</li>
+    <li>Neftegaz.ru, Oilcapital, Pronedra, Angi.ru</li>
+    <li>Thông cáo Rosneft, Gazprom, Gazprom Neft, Lukoil, Novatek, Tatneft, Surgutneftegas, Zarubezhneft</li>
+    <li>Reuters, Bloomberg, The Moscow Times (tin quốc tế về Nga)</li>
+  </ul>
+</div></footer>
+
+<script>
+{
+const CATS={
+  ma:{n:'Mua bán – sáp nhập',r:'Сделки M&A',s:'nganh'},discovery:{n:'Phát hiện mới',r:'Открытия',s:'nganh'},project:{n:'Dự án & khai thác',r:'Проекты и добыча',s:'nganh'},
+  policy:{n:'Chính sách – thuế',r:'Политика и налоги',s:'nganh'},market:{n:'Thị trường – giá',r:'Рынок и цены',s:'nganh'},sanctions:{n:'Trừng phạt',r:'Санкции',s:'nganh'},
+  auction_notice:{n:'Thông báo đấu giá',r:'Объявления аукционов',s:'gp',k:'g'},auction_result:{n:'Kết quả đấu giá',r:'Итоги аукционов',s:'gp'},license:{n:'Cấp / chuyển giấy phép',r:'Выдача / переоформление лицензий',s:'gp'},
+  revoke:{n:'Thu hồi / chấm dứt',r:'Отзыв / прекращение',s:'gp',k:'r'},law:{n:'Văn bản pháp lý',r:'Нормативные акты',s:'gp'}
+};
+const L={vi:{title:'Sổ tay dầu khí Nga',intro:'Nhật ký hàng ngày về ngành dầu khí Liên bang Nga: mua bán, sáp nhập, phát hiện mới, dự án, chính sách; cùng thông báo giấy phép, đấu giá và thu hồi lô mỏ. Mỗi tin có tiêu đề tiếng Việt và tiếng Nga, kèm nguồn.',
+ k1:'tin trong 7 ngày qua',k2:'đấu giá, hạn sắp tới',k3:'giao dịch M&A năm nay',k4:'lần cập nhật gần nhất',k4n:n=>`cập nhật gần nhất · ${n} mục`,t1:'Tin ngành',t2:'Giấy phép & đấu giá',t3:'Tất cả',
+ r7:'7 ngày',r30:'30 ngày',r365:'12 tháng',r0:'Toàn bộ',star:'Chỉ tin đã đánh dấu',copy:'Sao chép bảng (Excel)',copied:'Đã sao chép ✓',nocopy:'Trình duyệt chặn sao chép',
+ q:'Tìm công ty, mỏ, vùng, từ khóa (Việt hoặc Nga)',all:'Tất cả mục',company:'Công ty',cal:'Lịch sắp tới',cos:'Công ty được nhắc nhiều',src:'Nguồn theo dõi',
+ note:'Sổ tay tự cập nhật mỗi sáng lúc 7:43 giờ Moskva bằng GitHub Actions: thu tin từ Google News (tiếng Nga), phân loại theo từ khóa và dịch máy tiêu đề sang tiếng Việt. Mục ghi “dịch tự động” chưa được biên tập; hãy mở nguồn gốc trước khi dùng chính thức.',
+ empty:'Không có mục nào khớp bộ lọc. Thử mở rộng khoảng thời gian hoặc bỏ bớt điều kiện.',nocal:'Chưa có mốc nào sắp tới.',noco:'Chưa đủ dữ liệu 90 ngày.',ev:'Mốc',auto:'dịch tự động',
+ src0:'Nguồn',mon:m=>`th${m}`,nodata:'Sổ tay chưa có mục nào. Lần cập nhật tự động đầu tiên sẽ điền vào đây.',err:'Không tải được dữ liệu',mark:'Đánh dấu',
+ cols:['Ngày','Mục','Tiêu đề (VI)','Tiêu đề (RU)','Tóm tắt','Công ty','Vùng','Mốc','Nguồn','Link']},
+ru:{title:'Нефтегазовый дневник России',intro:'Ежедневная хроника нефтегазовой отрасли РФ: сделки M&A, открытия, проекты, политика; а также лицензии, аукционы и отзыв участков недр. Каждая новость на русском и вьетнамском, со ссылкой на источник.',
+ k1:'новостей за 7 дней',k2:'предстоящих аукционов',k3:'сделок M&A в этом году',k4:'последнее обновление',k4n:n=>`последнее обновление · ${n} записей`,t1:'Новости отрасли',t2:'Лицензии и аукционы',t3:'Все',
+ r7:'7 дней',r30:'30 дней',r365:'12 месяцев',r0:'Всё время',star:'Только отмеченные',copy:'Копировать таблицу (Excel)',copied:'Скопировано ✓',nocopy:'Браузер запретил копирование',
+ q:'Поиск: компания, месторождение, регион, ключевое слово',all:'Все разделы',company:'Компания',cal:'Ближайшие даты',cos:'Чаще всего упоминаются',src:'Источники',
+ note:'Дневник обновляется автоматически каждое утро в 7:43 по Москве через GitHub Actions: новости из Google News (на русском), классификация по ключевым словам, машинный перевод заголовков на вьетнамский. Пометка «авто-перевод» означает, что текст не редактировался; сверяйтесь с первоисточником.',
+ empty:'Нет записей по этим фильтрам. Расширьте период или уберите условия.',nocal:'Ближайших дат пока нет.',noco:'Недостаточно данных за 90 дней.',ev:'Дата',auto:'авто-перевод',
+ src0:'Источник',mon:m=>['','янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'][m]||m,nodata:'Записей пока нет. Первое автоматическое обновление заполнит дневник.',err:'Не удалось загрузить данные',mark:'Отметить',
+ cols:['Дата','Раздел','Заголовок (VI)','Заголовок (RU)','Кратко (VI)','Компании','Регион','Дата события','Источник','Ссылка']}};
+let lang='vi';try{lang=localStorage.getItem('sotay-lang')||(navigator.language||'').startsWith('ru')&&'ru'||'vi'}catch{}
+const T=k=>L[lang][k];
+const cn=c=>lang==='ru'?c.r:c.n;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
+const pad=n=>String(n).padStart(2,'0');
+const now=new Date();const today=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const daysAgo=n=>{const d=new Date();d.setDate(d.getDate()-n);return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`};
+const fmtD=s=>{const [y,m,d]=String(s).split('-');return {d:+d||'?',my:`${T('mon')(+m)} ${y}`}};
+const ls={get(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let rows=[],meta=null,view='nganh',cat='',co='',stars=new Set(ls.get('sotay-stars',[])),starOnly=false;
+$('range').value=ls.get('sotay-range','30');
+
+function route(){const h=location.hash.slice(1);view=h==='giay-phep'?'gp':h==='tat-ca'?'all':'nganh';cat='';render()}
+addEventListener('hashchange',route);
+
+function filtered(){
+  const q=$('q').value.trim().toLowerCase(),r=+$('range').value,from=r?daysAgo(r):'';
+  return rows.filter(e=>{
+    const c=CATS[e.cat];if(!c)return false;
+    if(view!=='all'&&c.s!==view)return false;
+    if(cat&&e.cat!==cat)return false;
+    if(from&&e.d<from)return false;
+    if(starOnly&&!stars.has(e.id))return false;
+    if(co&&!(e.co||[]).includes(co))return false;
+    if(q){const hay=[e.t,e.s,e.sr,e.ru,e.reg,e.src,...(e.co||[])].join(' ').toLowerCase();if(!hay.includes(q))return false}
+    return true});
+}
+function render(){
+  document.documentElement.lang=lang;document.title=T('title');
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=T(el.dataset.i);if(typeof v==='string')el.textContent=v});
+  $('q').placeholder=T('q');if(!$('copy').dataset.busy)$('copy').textContent=T('copy');$('lang').textContent=lang==='vi'?'Русский':'Tiếng Việt';
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.v===view?'page':'false'));
+  const keys=Object.keys(CATS).filter(k=>view==='all'||CATS[k].s===view);
+  $('chips').innerHTML=`<button data-c="" aria-pressed="${!cat}">${T('all')}</button>`+keys.map(k=>`<button data-c="${k}" aria-pressed="${cat===k}">${cn(CATS[k])}</button>`).join('')+(co?`<button data-co="1" aria-pressed="true">${T('company')}: ${esc(co)} ✕</button>`:'');
+  const list=filtered();
+  const by={};list.forEach(e=>(by[e.d]??=[]).push(e));
+  const days=Object.keys(by).sort().reverse();
+  $('list').innerHTML=days.length?days.map(d=>{const f=fmtD(d);return `<div class="day"><div class="date"><b>${esc(f.d)}</b><span>${esc(f.my)}</span></div><div>${by[d].map(entry).join('')}</div></div>`}).join(''):(rows.length?`<p class="empty">${T('empty')}</p>`:'');
+  side();
+}
+function entry(e){
+  const c=CATS[e.cat],u=safeUrl(e.url);
+  const main=lang==='ru'?(e.ru||e.t):(e.t||e.ru),sub=lang==='ru'?e.t:e.ru;
+  return `<article class="entry"><span class="stamp ${c.k||''}">${esc(cn(c))}</span>${e.reg?`<span class="meta" style="display:inline">${esc(e.reg)}</span>`:''}
+  <h3>${esc(main)}</h3>${sub&&sub!==main?`<p class="ru">${esc(sub)}</p>`:''}${(lang==='ru'?(e.sr||e.s):e.s)?`<p>${esc(lang==='ru'?(e.sr||e.s):e.s)}</p>`:''}
+  <div class="meta">${(e.co||[]).map(x=>`<button class="co" data-co="${esc(x)}">${esc(x)}</button>`).join('')}
+  ${e.auto?`<span>${T('auto')}</span>`:''}${e.ev?`<span>${T('ev')}: ${esc(e.ev)}</span>`:''}${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(e.src||T('src0'))} ↗</a>`:e.src?`<span>${esc(e.src)}</span>`:''}
+  <button class="star" data-star="${esc(e.id)}" aria-pressed="${stars.has(e.id)}" aria-label="${T('mark')}">★</button></div></article>`;
+}
+function side(){
+  const up=rows.filter(e=>e.ev&&e.ev>=today).sort((a,b)=>a.ev<b.ev?-1:1).slice(0,8);
+  $('cal').innerHTML=up.length?up.map(e=>{const f=fmtD(e.ev);return `<li><b>${esc(f.d)}<small>${esc(f.my)}</small></b><div>${esc(lang==='ru'?(e.ru||e.t):e.t)}<small>${esc(CATS[e.cat]?cn(CATS[e.cat]):'')}</small></div></li>`}).join(''):`<li><div></div><div class="ru">${T('nocal')}</div></li>`;
+  const cnt={};rows.filter(e=>e.d>=daysAgo(90)).forEach(e=>(e.co||[]).forEach(x=>cnt[x]=(cnt[x]||0)+1));
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,8),mx=top[0]?.[1]||1;
+  $('cos').innerHTML=top.length?top.map(([n,v])=>`<div><button class="co" data-co="${esc(n)}">${esc(n)}</button><i style="width:${Math.round(v/mx*100)}%"></i><em>${v}</em></div>`).join(''):`<p class="ru">${T('noco')}</p>`;
+  $('k1').textContent=rows.filter(e=>e.d>=daysAgo(7)).length;
+  $('k2').textContent=rows.filter(e=>e.cat==='auction_notice'&&e.ev&&e.ev>=today).length;
+  $('k3').textContent=rows.filter(e=>e.cat==='ma'&&e.d.startsWith(String(now.getFullYear()))).length;
+  if(meta?.last){const [,m,d]=String(meta.last).slice(0,10).split('-');$('k4').textContent=`${+d}/${+m}`;$('k4l').textContent=T('k4n')(rows.length)}
+}
+document.addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.c!==undefined){cat=b.dataset.c;render()}
+  else if(b.dataset.co!==undefined&&b.classList.contains('co')){co=b.dataset.co;render();$('list').scrollIntoView({behavior:'smooth'})}
+  else if(b.dataset.co==='1'){co='';render()}
+  else if(b.dataset.star){const id=b.dataset.star;stars.has(id)?stars.delete(id):stars.add(id);ls.set('sotay-stars',[...stars]);b.setAttribute('aria-pressed',stars.has(id))}
+});
+$('q').addEventListener('input',render);
+$('lang').addEventListener('click',()=>{lang=lang==='vi'?'ru':'vi';try{localStorage.setItem('sotay-lang',lang)}catch{};render();if(meta)side()});
+$('range').addEventListener('change',()=>{ls.set('sotay-range',$('range').value);render()});
+$('starOnly').addEventListener('click',()=>{starOnly=!starOnly;$('starOnly').setAttribute('aria-pressed',starOnly);render()});
+$('copy').addEventListener('click',async()=>{
+  const cell=v=>String(v??'').replace(/[\t\n]/g,' ');
+  const txt=[T('cols').join('\t'),...filtered().map(e=>[e.d,cn(CATS[e.cat]),e.t,e.ru,e.s,(e.co||[]).join(', '),e.reg,e.ev,e.src,e.url].map(cell).join('\t'))].join('\n');
+  try{await navigator.clipboard.writeText(txt);$('copy').textContent=T('copied')}catch{$('copy').textContent=T('nocopy')}
+  $('copy').dataset.busy=1;setTimeout(()=>{delete $('copy').dataset.busy;$('copy').textContent=T('copy')},2500);
+});
+route();
+(async()=>{
+  try{
+    const [r1,r2]=await Promise.all([fetch('data/entries.json',{cache:'no-cache'}),fetch('data/meta.json',{cache:'no-cache'})]);
+    rows=(await r1.json()).filter(e=>e&&typeof e.d==='string');
+    meta=r2.ok?await r2.json():null;
+    $('status').style.display=rows.length?'none':'block';
+    if(!rows.length)$('status').textContent=T('nodata');
+    render();
+  }catch(e){$('status').textContent=T('err')+' ('+e.message+')'}
+})();
+}
+</script>
+</body>
+</html>
