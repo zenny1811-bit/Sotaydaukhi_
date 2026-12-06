@@ -1,5 +1,99 @@
 [
 {
+"id": "2026-12-06-ceeb7b61",
+"d": "2026-12-06",
+"cat": "market",
+"t": "Không chỉ dầu mỏ mà còn cả điện: Các công ty Nga đang chuẩn bị một bước tiến lớn vào Nam Sudan",
+"s": "",
+"ru": "Не только нефть, но и электричество: российские компании готовят большой заход в Южный Судан",
+"co": [],
+"reg": "",
+"src": "prospect.com.ru",
+"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHlYaEk5XzEtSWk1WGdKWW52YUZERERsaUFJamtUVFlTaS1qUjJmdkQyVTdyU2d3VlhYRTBWVjc5aGZWX0Nwd2NIYVhldVFVNVBubERCOW9MWnNySjZCLV9PQy1iRDB3eFl6cUdYS0pwRzFsVjZXRUtidkpSaW50c0I1WkgzN09WN2UxTGpUR3RETGwtR2RHUUo5N1drOXpJUE1fOTJXZFBTNkQ2djc0SHlTODV4TTRDWC1QY2FjMl9GcjFIM1pyRlUyT3Rldw?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-05-9e953020",
+"d": "2026-12-05",
+"cat": "market",
+"t": "TATNP180930CE700: Quyền chọn mua cổ phiếu phổ thông của Công ty Cổ phần «Tatneft» mang tên V.D. Shashin",
+"s": "",
+"ru": "TATNP180930CE700: Опцион колл на обыкновенные акции ПАО «Татнефть» им В.Д. Шашина",
+"co": [
+"Tatneft"
+],
+"reg": "",
+"src": "Московская биржа",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnX21GTmwyYVhGN2pENEF0SzFOVUpzVEJwNG83bG5IcVlWTlB0TlJTNWl6STlxa0JkTlM4TkoyYmt3SW12YVRST0xNejV0WEFyMFRMWi1CbnA5Z1YyOERCMjNoaVJKdHcwNGpJ?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-05-725dce3b",
+"d": "2026-12-05",
+"cat": "market",
+"t": "Gazprom tiếp tục quan sát các mức thấp kỷ lục tại các kho chứa khí ngầm (KSKNG) của châu Âu",
+"s": "",
+"ru": "Газпром продолжает наблюдать за антирекордами в европейских ПХГ",
+"co": [
+"Gazprom"
+],
+"reg": "",
+"src": "Neftegaz.RU",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVlJ5NlpfSFEtVk56b1gyVlBQNHgzZFZVZXVBdWt6RmVsQWZOdWtXNHZPaXQ2aUJwaTB2dENlT05GdnZqM3RBQlo1dXFsVHBhSnZVVTlRUDZwLVVTdHcwbVZaNEJFTWZrOTR3ek1kcy16ckNldmJ3dlM0Z05NQVl2dkhRM2FqQW1XS1FSVUZ2dUtqZjhzVTBzOGFESUt5bkViOVBzYnp4U09rQkhDQkI4M0J4bmRPUk03Zllla1hR?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-05-e224b932",
+"d": "2026-12-05",
+"cat": "market",
+"t": "Dầu mỏ Bashkiria: Tatarstan đang bám sát",
+"s": "",
+"ru": "Нефть Башкирии: Татарстан наступает на пятки",
+"co": [],
+"reg": "Tatarstan, Bashkortostan",
+"src": "mkset.ru",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2xxUVdOTm9jaHpOYTFFSGJNU0FxdGN6MmJRNWktR3lQbnZzUDd5VjRndFlRZnlBdlVUSmJLUk5PaGRqLUdnb05OOWc4TW1PeWhxZl82NVJQNGNiVkVWcF9oMDh1TVA4cEpncnFJdUJhWE5CS09VcU4zcVl0cTc4U3ZjQWtlZDJxTEVGNDNR?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-05-353b4cfa",
+"d": "2026-12-05",
+"cat": "sanctions",
+"t": "Liên minh châu Âu đang chuẩn bị lệnh cấm cung cấp nhiên liệu cho Nga: các biện pháp trừng phạt đối với tàu chở dầu, bình luận của ông Peskov",
+"s": "",
+"ru": "Евросоюз готовит запрет на поставки топлива в Россию: санкции против танкеров, комментарий Пескова",
+"co": [],
+"reg": "",
+"src": "Финансы Mail",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkVtd2xlOTQxNFpmbU5UMUlfXzRBX3dJN0lhV1U5dTkydWJxUkMwWEIxT2sxdjI2T1E5QU1HSW5la3B3ekoyN3A5bmptTkxTdEN0MTZ5QTNZVXRqdnJWS1FMb3RudzFuRnQ2NjAzN0RMOVc2WFRmS1QzNktRd2pzNHd0eVVNcmV1YzdlQVJYRkVudFNIUlUyX1VycWRjUzBrRHJ1WVI0MjVRZGo0TUU2RWdaMUVUY3dQamFNVFB4RQ?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-05-9011542e",
+"d": "2026-12-05",
+"cat": "sanctions",
+"t": "Hạm đội bóng tối và doanh thu dầu mỏ của Nga: Các cơ chế lách lệnh trừng phạt và rủi ro môi trường",
+"s": "",
+"ru": "Теневой флот и нефтяные доходы России: механизмы обхода санкций и экологические риски",
+"co": [],
+"reg": "",
+"src": "Финансы Mail",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak5nQnBZV0Z4STZSUWVaN28zMVJ2TFItZnV5THdTb0ZDS3ZqdDVRNjlfZW9OQU5wWkZYWVdUN1RiOTByWG5MSXJVTWRtT2daY0l5UnNGTjJCZE4tNktvTHBZX09ZQ1BzTmFkb2ptN2EyVGpZS25kUHkwOHJLWFNNR2JpWWhkWVRocHhqOTZMODZmUHpYeHVWTGhUTWd4cjdiTGZvQkxIYUt4Qzg?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
 "id": "2026-12-05-915e4349",
 "d": "2026-12-05",
 "cat": "sanctions",
@@ -12,6 +106,55 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnJKd1R3TllOOGpORkw5Yk9CaFhfQ0JXTko2dk9kUHh0YXN4bXNxUktWZW53b0hOUks2TjFDU192WWJ2OG4xVXBWek13NTVUOHNOUjh4MWJ4dk45bmFXVjA0OERlN1JfUTg1aGlxMXg0MHVTekpWUG91RmkyMWhtdFhCYVdHdDVIanhHNzN1SHV3cml2V2VZLVQ5dlQ4SGswcE9aek1KNmx0OEdsel94ek1ONA?oc=5",
 "auto": true,
 "added": "2026-12-05T08:37:51+03:00",
+"tv": true
+},
+{
+"id": "2026-12-04-78a77e72",
+"d": "2026-12-04",
+"cat": "ma",
+"t": "Đạp ga hết cỡ: Novatek đang vận chuyển LNG qua Tuyến đường biển phía Bắc, có thể họ cũng sẽ kéo danh mục đầu tư của tôi lên cao trở lại!",
+"s": "",
+"ru": "Газ в пол: Новатэк тащит СПГ через Севморпуть, может и мой портфель опять вытащит наверх!",
+"co": [
+"Novatek"
+],
+"reg": "",
+"src": "Smart-lab",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkekIxaGN3QkpSNmJmSGVzbWZ1ZlpYc3ZtaUY5TUdIX2VKYlZEZmM0VmozVTJIU05VdTFCLVQ1NV9hQUlsdlB6UzV6NE54UQ?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-04-d7dfe1c4",
+"d": "2026-12-04",
+"cat": "sanctions",
+"t": "EU lên kế hoạch áp đặt các biện pháp trừng phạt đối với việc cung cấp xăng và dầu diesel cho Nga",
+"s": "",
+"ru": "ЕС запланировал санкции на поставки бензина и дизеля в Россию",
+"co": [],
+"reg": "",
+"src": "KM.RU",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeXJFYUc4WHNBdkNDOHk3bFRPZWxnM3RCcnFqYm9qaGllWDhWcmlSdTlmbVpRT2c3RERhTFdzZ3Y3RnJwb3NEVy1PcE5CZVgwUEdXSlRpVlNPd0pDZkVXYlJVV3FXcElLbWtGS2hYcF9MOG1OUlZmeW5ncGFtNWlpd1c1ZFhmLVZrOVhYRVJWSjNCc2dlWWFma2t4V3hldUh4M3FPXzVCdU1oTnFNXzVoSlhGeDNVV0g1SVE?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-04-4e388124",
+"d": "2026-12-04",
+"cat": "discovery",
+"t": "\"Rosneft\" phát hiện mỏ mới ở Yugra",
+"s": "",
+"ru": "«Роснефть» открыла новое месторождение в Югре",
+"co": [
+"Rosneft"
+],
+"reg": "KhMAO",
+"src": "dprom.online",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRF9oNF8tQjM2aVFMeDYzZ1NGUGtjQ3NyZ29qSDZ3YWw2YjR5b2t6enlLMDBWZi1NaXFmS2ExclN2NzV6VUcxYktZRWxWWmRIX2s4ZWVVdk5IX1JGYmRTNnJ1OWdRclpFV1hrZUFiU3J6SjFjN0FJSElpV0RidzZqaXlUamRDakFnWkE?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
 "tv": true
 },
 {
@@ -346,6 +489,36 @@
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOEhBVDR4WnJocjlkcnpqWlhQZkgtang2RHQ2a1Q3YVktTWtCdm11OHp5bHFBSkVXOUt4S2NJd3ctWUdjN3g4bjZVcUxkSmFDRGx1NnJtQzZqb1VDelVtWEdtdDF6S2xaUnFzWE0zcXNFbElJNVJlU0dqdUhwZ3BkcVl3aDBpbVdZenRNTzcwNGdjX09FMGMwZ3FxLUhRbTNUSkhrTWk3bllTT0RhRzB3WS0yc0dvUmtPNmhIN0JZWmRZaGQ4VnllZy1lVUZhUdIB5AFBVV95cUxPd0lGZGhBYldUN0NXdUV4c0lGbGZGaV93RkxwVm5GeURwQ0FQeXJDYURGRzNWWGFCRW5iYldjVjFTQzVfWEVxR3F2c3dyMjRVNXAyX2hNZzBKT2ZPX3hUVHRJYk5IaUN0WDJxckZUSENsOFBYSThkNDd5S2NYTExTZXozYzdlUUVyRko0UVdVbWRvc2JvYk5Wbm9LNmk2UHl3bXdyQjJ6Q0I0QWxDcmFVMHp6UHNGVEN1c0tZZG9qQ2lBcTBoU0UtbWJXOWMwVTVNbU1qVU1kOXBKb3cxbHUzak5iUUo?oc=5",
 "auto": true,
 "added": "2026-12-04T08:44:14+03:00",
+"tv": true
+},
+{
+"id": "2026-12-03-f57504a0",
+"d": "2026-12-03",
+"cat": "market",
+"t": "Hungary cho biết họ đang tìm kiếm nguồn cung cấp khí đốt thay thế từ Nga",
+"s": "",
+"ru": "В Венгриии заявили, что ищут замену поставкам газа из России",
+"co": [],
+"reg": "",
+"src": "prospect.com.ru",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWVOX3dycVBjRmlOQnFndGFtVHZwQjBtWlpjRENGRElTNURYaDlXLWtUc2lWNmtXbHJfU0UycjR5Y3VRdmdDUko1dzhUemxIRk5tQWwwRkJrcVlWQ0M1bm8wNjJvRkRQbzE4eXB0LTJfbVdYU1dVUFFfYTVhRjZoOThsdEhGdEtIVGg4eUVwT3hqbDZUT1FsRURKclFfNGFsQVdHRDZXSnQ?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
+"tv": true
+},
+{
+"id": "2026-12-03-97aa2606",
+"d": "2026-12-03",
+"cat": "policy",
+"t": "Doanh thu dầu khí của Nga giảm",
+"s": "",
+"ru": "Нефтегазовые доходы России упали",
+"co": [],
+"reg": "",
+"src": "Lenta News",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZYng0Z25YZFltbG1MUjdSbVhzLUdDOS1vQzdWSmtWTDVEZ1doOGdMZ3FRZlJlc1dsLXVQU0p6S1NJM2RwSlB5MVlGT19pcmFMOHVj0gFYQVVfeXFMTS1JOW9ScXhYVFNXSWxXOERYYzZWNFpTczgycTc2Z1IxMnk3RGFWTVJ3eHM1LWdtRllCdWtjeTU1akhVeFBGLU1GM0FkSFFkX20weXdwMkRIZg?oc=5",
+"auto": true,
+"added": "2026-12-06T08:38:37+03:00",
 "tv": true
 },
 {
