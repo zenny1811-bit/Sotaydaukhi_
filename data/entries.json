@@ -1,9 +1,510 @@
 [
 {
+"id": "2026-12-30-6abf38b3",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Ba thành phố, một mục tiêu: Hội chợ năm mới Gazprom Neft",
+"s": "",
+"ru": "Три города, одна цель: новогодняя ярмарка «Газпром нефти»",
+"co": [
+"Gazprom Neft"
+],
+"reg": "",
+"src": "yamal1.ru",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUZkeUhJOHJSc3BtWGZUZ0lPblJFcjBvekJsSFYzbEhrVDZpRXdLY3R5SVRmZVdZdl92Sm5tOGVQTGVkMm1TYVFLR3ZNT3RZQ2xlcXR2Q0VnTnJRZEktcm1PQzRRb3Y2NnJoWERjRmhYVUp2QkgzRW9pUGdBOHJiZXVia2hhZkNqdWtwWElnWmhockgwUEt4NFVn?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-9a770895",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Rosneft đã tăng giới hạn cung cấp xăng cho người dân Tomsk trong kỳ nghỉ lễ",
+"s": "",
+"ru": "\"Роснефть\" увеличила лимит на отпуск бензина томичам в праздники",
+"co": [
+"Rosneft"
+],
+"reg": "Tomsk",
+"src": "РИА Томск",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVlFQejhjNFRkZmtfWTdPYUJKMEpORmpBVXItM0IyNTV2QklGMlc3Qkg5dmZPQy1EbE5vZ1Jha2gwaC15aWxteGdJVTc3Y1dqd0NMNlhyN1NSY0VFc3o2X1NrZUZSX2haZUZ1cnExcEVheTNJVWQ4Q2M5cEd1eV9LRHhIbUpZc3hxdWo3aWJRUkEtVl80N2JZQ2czNTNlbUtBaVNMUHllVUxXZw?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-1a436057",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Một tổ hợp rửa xe tự phục vụ được mở tại trạm xăng Gazprom Neft ở Kineshma",
+"s": "",
+"ru": "На АЗС «Газпромнефть» в Кинешме открылся автомоечный комплекс самообслуживания",
+"co": [
+"Gazprom"
+],
+"reg": "",
+"src": "yamal1.ru",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXJaZk9tZUEtQ1dYVk5BanpwMkQxblllczItUGExSW5NQVdDNTNXMTBDNERmMFM2aEstQzJPR09jeGtXZDM2c1RYTjQtdVcxdWdWbi0yS1M5bFJQTTBrSkNydF8zVmRWcVRHdGV1TDVpbEkxRm1iYmxZam1iYjNTZ0MzcWhKRXZUR3p4Y29CV1dpczZaTjBDbFpJZVpNS3diMENYZWxab0JKMlpnaGNqMW80Um9xSXNlV2c?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-f12ced8f",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Dự trữ dầu vẫn giữ nhưng thăm dò thiếu vốn: Bộ Tài nguyên yêu cầu trợ cấp",
+"s": "",
+"ru": "Запасы нефти пока держатся, но разведку недофинансируют: Минприроды просит льгот",
+"co": [
+"Minprirody"
+],
+"reg": "",
+"src": "Smart-Lab",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YX3o3V2JhNTY3am5hV0xZeHptRGl3QTZOZmowakd0TEs1eDhlYjVCcFJ3OVNuTXVXeDRabzlxU0ZIdVJrRE5rR00xc2lXQQ?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-f125a66d",
+"d": "2026-12-30",
+"cat": "project",
+"t": "Giám sát môi trường không phát hiện bất kỳ ô nhiễm nào tại các mỏ ngoài khơi của LUKOIL ở Biển Baltic",
+"s": "",
+"ru": "Экологический мониторинг не выявил загрязнений на морских месторождениях ЛУКОЙЛа в Балтийском море",
+"co": [
+"Lukoil"
+],
+"reg": "",
+"src": "RuNews24",
+"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0ZfUW5sRFFTZzh1RE1kbmhnR1pxcTlKMUpGR2x2UjczUlpEQk1PaEM5ZmdrYzUtd3l3TFJqRm5lNmsxVTBsNE94TEgzZXJWTC12Q2hVWFlhMS1PVGJkOXJydHRjZlUzNW5FajRISlZzTzNLTWkybmVNMWhOX3diOTRMRGs0N2xNb0tMWTV1R3hqTHc2YngyeTVhUS1HUjdrVWtFUnh3dlVMYjJFdl95YkRRYTNuU0ZjQUJZWHJxZ3hiQUdUQm5naVpjZ2cyY3ROOHJkMmh2MFp6U0JiVTJRRg?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-bbd7e0c0",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Nửa thế kỷ trong lớp băng vĩnh cửu: Yamal biến thành xưởng dầu như thế nào",
+"s": "",
+"ru": "Полвека в вечной мерзлоте: как Ямал превратился в нефтяной цех",
+"co": [],
+"reg": "YaNAO",
+"src": "Правда.Ру",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hX3Z5QXBtbG4tUVRZRWVGOXA3TnozdHhha1JLRmRfOVdUWURFcW5qVHpqM2s5S3VNY2o2cXRoMnpwR3p1MXJ2ZGhEdzdSYndqRjdidHBMTk1oX1BqSGJNRmNjTmM4QW50QlJBZ1hheEM?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-28a24c6f",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Thùng cạn kiệt ngay trước mũi các nhà máy: Dầu Nga ngày càng chọn xuất ngoại",
+"s": "",
+"ru": "Баррели бегут из-под носа у заводов: российская нефть всё чаще выбирает дорогу за границу",
+"co": [],
+"reg": "",
+"src": "Правда.Ру",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44T3JRRTlIVi1Ta0xfank4MElPZVVTSVV1R0NHWXNZU2FVUE5oUFhxVVk0b1NMOW9YVVdqMVZpWnZGeDJPb2J1MXZUOVdpOElLNDZ6UjBleHdtSzE3dWRwM1lZejVJTGIzWm9oOEpDTjNEN1A0bGlWWA?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-300b281a",
+"d": "2026-12-30",
+"cat": "market",
+"t": "LUKOIL đang sản xuất dầu tại ba mỏ ngoài khơi ở Biển Baltic",
+"s": "",
+"ru": "\"ЛУКОЙЛ\" ведет добычу нефти на трех морских месторождениях на Балтике",
+"co": [
+"Lukoil"
+],
+"reg": "",
+"src": "Интерфакс",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SS0VBYXA3Z1JBbWdKalhmXzJKdzRyWGJ2V2JXX2pLdjFkRkYtUTE3dVpvM2tmbGhCQmF2WHJBWE5mazZEd1lGbjJNLVJSMTZKYnfSAUtBVV95cUxObkU1ZXcyY3Q1Zzl1dGw5X0dSVU41ZXNkNHVqY2lqb09mX2h4aDM5WmRsdEdwRFN2cWUzbC1HZ2pXTXd4RUVEcnlKLTA?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-e04e951c",
+"d": "2026-12-30",
+"cat": "policy",
+"t": "Dầu Nga giảm giá tháng 12, giá thuế khai thác khoáng sản 68,18 USD",
+"s": "",
+"ru": "Скидки на российскую нефть в декабре выросли, цена для НДПИ составила $68,18",
+"co": [],
+"reg": "",
+"src": "Marketpower.pro",
+"url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFMwcmZpdnhlRENDYjFZZy1VTzRxWjNfRHJVeHpLQlVTVGlZVnZaZExPbVBFRURCZjJYaUNVM3hEZUFwM05sX1E4R211V1g5MG5Odk1BMGgwdVJ4aTFVTkttVU1GeHVFZHNXald1SjB5bnpEQ2R2d2dyWnlCeXRxVWhxaW01Y1NieFJIRGxjcTdfT1piSzJ5bHZSSFhJWWkyQTdCVFRIM2Y1UQ?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-aba6e82d",
+"d": "2026-12-30",
+"cat": "policy",
+"t": "Damper trả thừa: Bộ Tài chính sẽ cố gắng hạn chế bồi thường cho công nhân dầu mỏ trong tháng 1",
+"s": "",
+"ru": "Демпфер переплатил: Минфин в январе попытается обуздать компенсации нефтяникам",
+"co": [],
+"reg": "",
+"src": "Правда.Ру",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YaHZBSk9ZNTVacERYS2k5ZmV5NDZucy0wWXMzT1dQRmg4QkhuaXplaWVNdDVzY0hxc3FUOXpPN0Q5ZzVCaVhmRERjTUNtRW9NTEppZzNOUmNXRzU3VHBIRlljSmdyRF9TeVVOZkpaNGpqSzgzdFdVY2dDTG8?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-ac13a6e2",
+"d": "2026-12-30",
+"cat": "policy",
+"t": "Bộ Tài chính đang thay đổi luật chơi cho công nhân dầu mỏ. Ai sẽ thua nhiều nhất?",
+"s": "",
+"ru": "Минфин меняет правила игры для нефтяников. Кто потеряет больше остальных?",
+"co": [],
+"reg": "",
+"src": "Smart-Lab",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90MUdCSjBfclVjT0tmdFRXQVpGcEdwTnB1MFFZaXVmYkRVX1NfMi1KQWk5UHF6Z09GS3J3bm1aU0tVUmU4eW00akdxY25kQQ?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-82b66a33",
+"d": "2026-12-30",
+"cat": "policy",
+"t": "Ý kiến của các nhà phân tích. Bộ Tài chính sẽ tính toán lại van điều tiết nhiên liệu, không mong cổ tức từ Gazprom",
+"s": "",
+"ru": "Мнение аналитиков. Минфин пересчитает топливный демпфер и не ожидает дивидендов от Газпрома",
+"co": [
+"Gazprom"
+],
+"reg": "",
+"src": "БКС Экспресс",
+"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY0xpYWhYY25May1oQnhiRFdpc1B1Z2RDZ0dSMjdPLUcweWdIRTVtZ2NET0Vwd3BVRzMwblBjb0JoWS1hR2dtU1ZqWjg5OWR5ZmhLSjhJZmNKbmdIX2E0bG9kOVFCWDE2QS1VWGhWNXY2UmtTZDA0NUtmNkMtOXd0WjZjYnF5U201cC0yQVYxNzlsczNtTHpzT3FTTjB6T0ZRTXdXb181M3RaakxaRFFsdlJuME9iM3paM2YtS1hCUllvbFREaVQ2NnJaajk2MDBkSHAzY1VLNm9KRnJoVnhEWlk3NA?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-27fb64bf",
+"d": "2026-12-30",
+"cat": "market",
+"t": "InfoTEK và Noyabrskneftegaz đã phát hành một dự án đặc biệt về lịch sử sản xuất dầu ở Yamal",
+"s": "",
+"ru": "«ИнфоТЭК» и «Ноябрьскнефтегаз» выпустили спецпроект об истории нефтедобычи на Ямале",
+"co": [],
+"reg": "YaNAO",
+"src": "ИнфоТЭК",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVI2MnZqWENWR0huZ0ZkaVgycTR1NFc3OG5rV2lGU09zRnR2RlczdF9GQWlPbXF0dlVRY2JFN09CRG1hcUZzYzluX21DRjhfN1hmNm5FWXYyQXgyUjUySDI5YnlVb05faTZmTTRjdmp1Tk1LaDZ2dVZWdGtqSWxPdWlWdXpPYkp2eFNyMUdWLVhRNkR6aXhrOU4xWUtuWUUyNzZ0UEVn?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-014f13c6",
+"d": "2026-12-30",
+"cat": "market",
+"t": "NII Transneft đã tìm ra cách bảo vệ đường ống nơi các bộ bảo vệ không thành công",
+"s": "",
+"ru": "«НИИ Транснефть» нашёл способ защитить трубу там, где не справляются протекторы",
+"co": [
+"Transneft"
+],
+"reg": "",
+"src": "ИнфоТЭК",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWVrcDNtWE9TVC16NEZpM25WRmJiWEZBNC1DTzlCWFpvTDBVSFZmSnY5UzFCTWxPcXZNd3NqZ09UWmp1TExuN2pkamJLdHczQkh4ektEb2tNcUxpNjFoa0Q4VFJHVnh4X2NSbkZLQXhVZ0Z0QXhxUGNZbUpTN1lZZVJkdmZGZzEwRnYwMXdKMEVJa2hTbXR5aFJzczI3eTJpcWM2OVlR?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-4d51c221",
+"d": "2026-12-30",
+"cat": "sanctions",
+"t": "London gia hạn miễn trừ lệnh trừng phạt đối với các công ty dầu mỏ của Nga",
+"s": "",
+"ru": "Лондон продлил освобождение от санкций для российских нефтекомпаний",
+"co": [],
+"reg": "",
+"src": "nprom.online",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVlRX1dZU0JRa0R5Y1dpV3kzWEVYRk5MeWZCckhHc0J1SVlWanBOR0lOQVBsNGNOZURscUpYZGotZkUyNW1INGJ6ZzJwcnc2Rmg3NUFuUjlRcndJSk1LbmpOQ2o4d2x2QUktRzR0ckcwd0hjSG9JUzNLUmkxNkp3alIxcw?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-2d3387a0",
+"d": "2026-12-30",
+"cat": "market",
+"t": "Dầu Nga đang được bán với mức chiết khấu kỷ lục: Urals ở Biển Đen rẻ hơn 50 USD/thùng. Điều này có ý nghĩa gì đối với ngân sách Nga?",
+"s": "",
+"ru": "Российскую нефть продают с рекордной скидкой: Urals в Черном море дешевле $50 за баррель. Что это означает для бюджета РФ",
+"co": [],
+"reg": "Black Sea",
+"src": "Forbes.ua",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaFB4OVBzXzUzRXZOaGhMQWlMTUc5SWtTVHY5ZV9tamstQXVTRUFZcmxhUk9FYm9OVWJtMm1vMUFSTkVCUklmOEdSYXNhRWNLUkpRU1VkVHlzVW85OXVuUWhablF4akVIVE1qdVN6RW9xUWJlS1ZOdUVTbzVoLVFNRVd6cDNxSjVjWVBacTVEMEhfTHNQdnVGaFU2OEJ1dnliYlVvTHZTM05ucW93VGlzcTd5Qmt3bEw2NTlvaHZaM2NvcEE3SFhNZ1JQTjQtZVh2SEk0VXdOaTJTdw?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-18f00781",
+"d": "2026-12-30",
+"cat": "sanctions",
+"t": "Thủ tướng Saxony kêu gọi trả lại khí đốt Nga cho Đức",
+"s": "",
+"ru": "Премьер Саксонии призвал вернуть российский газ в Германию",
+"co": [],
+"reg": "",
+"src": "Delo.ua",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmRxWThrNkpFTHFCTk5BdS0zYzBjdS1SMy0tbTFVT05wbVFNdkZhNFZ6LW5VV3oweHl3SXBNbUxNZ0lPY2R5T05LUkZlUEEtS1dhaFpNdDA1VEFpU1FCclRxU1NNdk5id3dFb2pNVXBUdWJnaGxLbFFfUW8wM0xreWNXR19pWUpNUWlRZGo0SFNZRzg?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-30-89d3146d",
+"d": "2026-12-30",
+"cat": "market",
+"t": "LUKOIL và Rosneft nhận được lô đất ở Ugra",
+"s": "",
+"ru": "ЛУКОЙЛ и Роснефть получили участки недр в Югре",
+"co": [
+"Rosneft",
+"Lukoil"
+],
+"reg": "KhMAO",
+"src": "ИА «Девон",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWmhfa1FHRFF3aGgxSExhaWZBak1JX2R4NUhmZjNxenBCLWZFS09EdXVJcjI2T3NnZHJ4dEN0dVdxblFEakpSMVhCWUtVZ2cwMnBKbXEtYllBdFYyTEU2T05Zc3BpdlpYNndtQmY4RGFEaTZhZkhUN2NHME1SbVNDV1VaYXJpUmk0TlE?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-40ae7b21",
+"d": "2026-12-29",
+"cat": "policy",
+"t": "Siluanov: Bộ Tài chính sẽ tiến hành rà soát van điều tiết nhiên liệu vào tháng 1",
+"s": "",
+"ru": "Силуанов: Минфин в январе инициирует пересмотр топливного демпфера",
+"co": [],
+"reg": "",
+"src": "oilcapital.ru",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTZFZWo3Y2wxNXJkTVFRclFZV1JfQllhQVhWRzJmQU1UbzEzdmpQbzdfNy02Si1LeGotOGI4eHFPbGo2akpwWGdKYjRJWTAxaTE1a2lSRlBrYmN0NWMwUHA5azVsSnBRcXR6eWREd0t6eUdqdTlHUzdxQnp2ODc2YlpDQU1qaXFnN1RoT1ZZcnNQMGpJUTJTd3J6MEs5WWpfWW9obERDUXZEOWV4Zi1UTzhPcw?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-71c49a6a",
+"d": "2026-12-29",
+"cat": "policy",
+"t": "Giảm xóc theo quy định cũ: Bộ Tài chính muốn cắt bồi thường cho công nhân dầu khí",
+"s": "",
+"ru": "Демпфер по старым правилам: Минфин хочет урезать компенсации нефтяникам",
+"co": [],
+"reg": "",
+"src": "Аргументы Недели",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUM3NThFY0c1RmdaTkNkU0pueGpGMmJVdjlfY21BaUVocWhDUkRoU1FUWWF4LWdreDVaSUdXaWswX296cDJuUXJvbFhZWkpMb0tkNlN2Wk8wQk1VdUF0bXMwQjZ4dHo4R1FIN293TVRGb0pocHctOVZqYktiazNPSkx4Yk9DQWVRQTVhRzBKT1h5ZVhVckZveFJWZzg1bjh2b2E3VW52SEQ5V3JGWXVr?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-cd3001a9",
+"d": "2026-12-29",
+"cat": "policy",
+"t": "Bộ Tài chính dự định thay đổi cách tính giảm xóc nhiên liệu",
+"s": "",
+"ru": "Минфин намерен изменить расчёт топливного демпфера",
+"co": [],
+"reg": "",
+"src": "https://mos.news/",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGpINTEtbWlnbGFDcktNZ2VTVzEzVXpfMEl4RWkxejkzeEI5NTNVZ0Z3RWFnVXI2dWZ6RUNxZ09KZFk3N1pHQ1pabnNwODZyQk42UE11enhyalp1QldZM1l2c2o4S0NFVkxveUxfdGIyd1kxQkNPVUtERUNaYWRsRU9XUzlmVS1GendBUzVHajdVVTlmM1FDRGlvWV83SjdMWjFrSkVuWTJrWVpf?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-2ea8a853",
+"d": "2026-12-29",
+"cat": "policy",
+"t": "Dầu Nga được bán giảm giá vượt mức tối đa tháng 4/2022",
+"s": "",
+"ru": "Российская нефть продается с дисконтами, превышающими максимум апреля 2022 года",
+"co": [],
+"reg": "",
+"src": "oilcapital.ru",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWZJMnpnMV9tc2NaSmJnUUt5TUpYUjNGYWZqTHZfUnZKMWt6RVhUbzVsUmRKUkdBM1lLVE1EbV9UQUxPbUpOTHhERnp5THRRNnREWWdxcEY3dk9VU2ktcDNQYm9DSUVtNnpwVTU0STdLaGQwSWVLZDkwSENCVHlxWnpjR0FHWThFMGpkdFROMnBTbm1VaWVEaXh0NTV1VkJ4RDRELUVHTGpQXy0zQnpjUW4xY2dTdVNzRUV5SFdjV081SzBjNXY1ZTl3?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-a2ec9efa",
+"d": "2026-12-29",
+"cat": "policy",
+"t": "Một tấn dầu Tây Siberia trong tháng 1 tại các nhà máy lọc dầu của Nga giảm xuống 34.500 rúp",
+"s": "",
+"ru": "Тонна нефти Западной Сибири на январь для НПЗ России подешевела до 34500 рублей",
+"co": [],
+"reg": "",
+"src": "oilcapital.ru",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2ROZExRZmhhS0hPM01obm5YSDA4UlhPeXJ3aU9xOHZSX2tLdTFxZ3l6YUFUX1pjSG02NEFZZ3lTRUx1WUVqakZqN1V3OS1JV3ZWMTNPTEZndG5HYk9kZjM2SS02QlE2ak8yRWFOLTI1UnpDQWtiYXA0T3dYTk84bmpIWHFQbVFQRmx1N3ZZemNEbk1lZ1BoeGI1aEM3VzVHaDR0Nk9McGZ6aW5Bb3FsTnpQbWJKaGVublRGbk0yMGxTYko4U0E?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-f505b534",
+"d": "2026-12-29",
+"cat": "market",
+"t": "Chuyên gia Gromov không kỳ vọng sản lượng dầu ở Nga sẽ tăng trong năm 2027",
+"s": "",
+"ru": "Эксперт Громов не ждет роста добычи нефти в России в 2027 году",
+"co": [],
+"reg": "",
+"src": "ИнфоТЭК",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdW55dW5hNmFwSkczQWNxTlN1Zmp0SGtVcjJPUFZIYy1VZTBINlJGQ3lfYXp0dEtwVUk4VHNyM3RpOVEyZUJJWmgwVEZpUFIwMUdfaVpNSzgxazFlSnJaXy1UdV9TSlV2VE5BWk1FLTMzbms3WXdQRzlaUFdUaV9yVnFLeTF6YWMyaFpTVmxxTQ?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-3a34a3af",
+"d": "2026-12-29",
+"cat": "market",
+"t": "Sản lượng dầu ở Kazakhstan giảm sau các cuộc tấn công vào nhà ga CPC",
+"s": "",
+"ru": "Добыча нефти в Казахстане упала после атак на терминал КТК",
+"co": [
+"KTK (CPC)"
+],
+"reg": "",
+"src": "DW.com",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2g3ZHhSdVladkRiY1R3MTRKT2dFeVhJN3ZSRVFWV2pDYV9mSy1VdWUyR2Zld1BNOVgycUpsOFNkdXl2dG1WRmROR0Z0ekpSdnNUNkVNYzVLR1JfR2lfWC1Xa1hzTjV6dExFbzBPcjg4SGVnWlRqLWV2b0RHUm5lcFFwZmNfSVFfN1FHd1N0MDVmbS00UEHSAZYBQVVfeXFMTUVzdHg0SXJLcjJxOWlzY0x0VncwOVR0TDRUbkswZlN2bkRpMXBmWXJ2ajY5eFhKckFKWWctbzlud0lmMTd3VE9DcUlpeXFjdm5IUEd4YW5rZXNCc0tzdzdlWTV1OXZMUEZPNmlod2FWM3VJMGd1bDlBcEZQcUZkV3BZT0s3ODF5NEtpeFFHTktmUWwtMGJn?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-4d218515",
+"d": "2026-12-29",
+"cat": "market",
+"t": "Kế hoạch cung cấp nhiên liệu cho miền Bắc nước Nga vượt 13%",
+"s": "",
+"ru": "План поставок топлива на север России перевыполнен на 13%",
+"co": [],
+"reg": "",
+"src": "Neftegaz.RU",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOanlid19uNHp5c1EtRXpCc3ROb1U1UzVSakJXalRYWWN4R0tlbHE1QWkwYXJrajhRR3B4UndfRzJnbVZPMS1lSUFnbThXbnhUVmRtS3VUVDB2Wm9WWlNPUGJmcHRjVEJfNjBuWlV6SUJkeWRqSzVlSWJQR0l6V0ROMnc5cVI1RjYxaEVveG1IaWFFOU9UN2FFeVVzZmc?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-d75d5b6b",
+"d": "2026-12-29",
+"cat": "market",
+"t": "Sáu tháng khủng hoảng nhiên liệu: nguồn cung AI-95 tại các trạm xăng của Nga lại bắt đầu kém đi",
+"s": "",
+"ru": "Полгода топливного кризиса: доступность АИ-95 на АЗС России снова начала ухудшаться",
+"co": [],
+"reg": "",
+"src": "ИнфоТЭК",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUVJOXh5OGJJclJUY2l3alZ2bGNhZzlfWUVkQlc1QnBjSkl5eUNjcTRSOTRFRTBKbnhBNEJHQ3NBNV9obUd4UXc5ZlQ1RFNXLThiMGt1UWw3R0h1VXprdWJlTm1VNHBJVGpCVkhVNmdGclJMNDFjMFYyV180d0lWSERqbnZNVDlub3JXY19VYmdqYXlSZ0tuZUN3YjVXMkxfMjFBRk9UbS0?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-1fe8fb65",
+"d": "2026-12-29",
+"cat": "market",
+"t": "Giá dầu Urals của Nga giảm từ 110 xuống 50 USD/thùng trong 3 tháng - truyền thông Nga",
+"s": "",
+"ru": "Цена российской нефти Urals за 3 месяца обвалилась со 110 до 50 долларов за баррель, - российские СМИ",
+"co": [],
+"reg": "",
+"src": "Цензор.НЕТ",
+"url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSWFpbHlSWFZ6YURxQmdtczMyRWNMaDlmeXpEZENzV0dKbk1IbjJfTzA4Zi1CdDhnLVc0OXAyWHoxZ1lNb1NsODZZMGNhZHlZREdHdzhLSGpjUlMzYjMxVG9kVFRwRng4TUlvYUlTX2NjSzNwWGo5VFN6bUhDb0lqT2NDeDY3Q29pY2hsOTQzbmVFUnBRVk82dFdEWDRXOUx5Q3dFMklBSmJ4MVJzR3BpNDJzcXVYRHdQNHVFSlJEXzlRSklSRGkwdmR1OVNNZTg?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-0ed90d08",
+"d": "2026-12-29",
+"cat": "market",
+"t": "Dầu Urals của Nga lần đầu tiên giảm xuống dưới 50 USD sau 6 tháng",
+"s": "",
+"ru": "Российская нефть Urals подешевела ниже $50 впервые за полгода",
+"co": [],
+"reg": "",
+"src": "airpress.kz",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjV0E2LVF0THNVcmQ1aXhDNWwyMHRYYnI2SG13aDhucXJEM1l5RVNJal9XUXBURDdJOGZ1UzBXRndmdUJtM1E0VC0wLUFHWkEzLVdmRmdBN0FtQVZaSjhUdEpKcGNwaFRrZVh2Q3owaEZFYUo2OFBYS3hsUzh4SVE?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-6e7b0b29",
+"d": "2026-12-29",
+"cat": "sanctions",
+"t": "Giảm giá dầu Nga đạt mức cao nhất kể từ năm 2022",
+"s": "",
+"ru": "Скидки на российскую нефть достигли максимального уровня с 2022 года",
+"co": [],
+"reg": "",
+"src": "Економічна правда",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNmU3bHlUa1BaRW1xTkJfSjVhTTFRMGRlTThaQVdlNm54eGR4MDV4Q3NodXVnT0hoMWRRRDJCMFpVSllQTUhLMU5RY0hNUmJ5Z01rS2dNTW0wZFl3MlZ6Slc2UHlnYzRGMkg3b293RVJtZlQzQUo1aGhISFIwaHg2RnpiM1owaTBPSm5TWkJNdU9oZHFRcklKR2cxbnlXTlNMOUd30gGvAUFVX3lxTE1fSE9ZM3lXV2MxN0VlUXBrb0ZFZnVnVDE3LWh5RmJfd3dzOEk5WkgwbWc5SDc2ZXk0aDJUb1lMQjV5VmNzOVRjVDZ4QmNsSEt0SFNRSHRVWFl1ODJzUXFDLTUzWE52R0wxeVpCaDFNLTFtY3BrRXRKd1dwYWF6Ull5OHppb2VLUG5BU05XbzdqOEFjd2JvTm9yZlo1Zkpmd2tsVFU5VUZ6MFdlTEphTTA?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-34f9dd9e",
+"d": "2026-12-29",
+"cat": "sanctions",
+"t": "Dầu Nga giảm xuống 50 USD/thùng: thu nhập của công nhân dầu mỏ Nga đang giảm",
+"s": "",
+"ru": "Российская нефть подешевела до 50 долларов за баррель: доходы нефтяников РФ падают",
+"co": [],
+"reg": "",
+"src": "Портал АНТИКОР",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZkRySzFndHE1a184NW9SN1dtRFRMTmlWRmZEUGFHZlQ1WjNQVVZQTXV3cEgwcmQweWdxeWxpcGYyYXJ0LU10eVUwTmxpR1g1V0o5VUxyNVRwQmYyYU43SW9qbmFJaHYwLUVTM09uQlhZMmZHWDRqR2tFZXJwRmVzUHFCcVRyX1RXcXlUS0NRcEJkUUZTMWJjcmVac1J0dnlwcHliNDQtams1ZC0wQW5ncGFodE9CempUX3VaWU1xeWVUeHc?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-29-7378742b",
+"d": "2026-12-29",
+"cat": "sanctions",
+"t": "Rẻ hơn 50 USD/thùng: Nga bán dầu giảm giá kỷ lục",
+"s": "",
+"ru": "Дешевле 50 долларов за баррель: Россия продает нефть с рекордной скидкой",
+"co": [],
+"reg": "",
+"src": "MY.UA",
+"url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVo4aE9WamhvdkVqNU1vcDdQbkIyLUF1VHlzSDNGVFoydjRlWHFfNFRzbGpaVHoxRG5YVDl5U2JXQ1ljTkI2QU5oZGkyTjRpbnl1UC02NTZybXhGS1NHOUs2eHFXWVJKOTlDZHk2S3NFc3BLSEozakp2TEtjZjBLM1hOQTIyQVJHS3RBdWY0U2poOG44NmVHVm5iZDROcFlTT19oNnRtQ25wSzRGbXfSAbMBQVVfeXFMUDZKd2ZSbHM3NjA5TzdaTzRXVmxBVnhUd3V3cFBhRkpDMkFuOFlEbXZTNkgycG5YckZkSnlGLVFMUzN0TFJ3RFNwOFM0aTMxVkFUdGhmN2lTd0xDclJ0SDFGY09CNjQ4NkI5ZHRTWFpXWFVwOWszeDE0UjZXb0xCYV9SWDlKYjhNNTBmVXZXZGp4YXZfbm03dDYxS1JXenE3TTIyS1ltNDlBa291dmtSZnBpVVE?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
 "id": "2026-12-29-79336a48",
 "d": "2026-12-29",
 "cat": "market",
-"t": "О предстоящей дате закрытия реестра акционеров ПАО «НК «Роснефть» 12.01.2027 года",
+"t": "Về ngày chốt sổ đăng ký cổ đông sắp tới của PJSC NK Rosneft 12/01/2027",
 "s": "",
 "ru": "О предстоящей дате закрытия реестра акционеров ПАО «НК «Роснефть» 12.01.2027 года",
 "co": [
@@ -14,13 +515,14 @@
 "src": "Газпромбанк",
 "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUbDl1M0lMWWR1bUNzVFpJUUVJOXBNWWdURG9oSzI2dnJuX2RLX0tHUWhzbXF2bHkyTkMzS0N5LVlzbzVPd29sOFhpSV9OVnFpLXBr?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-a78da468",
 "d": "2026-12-29",
 "cat": "license",
-"t": "Британия выдала лицензии на продолжение операций с «Лукойл» и «Роснефть»",
+"t": "Anh cấp giấy phép tiếp tục hoạt động với Lukoil và Rosneft",
 "s": "",
 "ru": "Британия выдала лицензии на продолжение операций с «Лукойл» и «Роснефть»",
 "co": [
@@ -31,13 +533,14 @@
 "src": "Общественная служба новостей",
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1hwcXNPUnN0Q212OG1naHVQTkUzbHdRbUIxMWg1LWFBeHprbWdWT2ZDcXM1T1ZuLVN1R3VEUlJ4WXRJQzBlLW1PdW5TWWF3OTl1S0VHSUs5WTc5NW5pbUlVTFdnMVZ1dmNBYTNPN0h0V0JwN1RVc2pMUUJxR1BXYlhoQ2lldmd0Wl9raDJHdDJNZ09SbVg0NVN1bmZjN1N6WEtkUG5ia2g?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-37743bc8",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Татнефть утвердила дивиденды за III квартал в размере 31,44 ₽ на акцию",
+"t": "Tatneft đã phê duyệt cổ tức trong quý thứ ba với số tiền 31,44 rúp trên mỗi cổ phiếu",
 "s": "",
 "ru": "Татнефть утвердила дивиденды за III квартал в размере 31,44 ₽ на акцию",
 "co": [
@@ -47,13 +550,14 @@
 "src": "Smart-Lab",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mTlFIN3pxaWxmcmRLMFBzN3Jjb3RxTGZLZ2RibmVFc3RERVlwRUpKb0xvSzRndlNqZmdKdllrMzVxTXdzTi14SkgxTGprdw?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-52e44602",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Акционеры «Татнефти» утвердили дивиденды за третий квартал 2026 года",
+"t": "Cổ đông Tatneft thông qua cổ tức quý 3 năm 2026",
 "s": "",
 "ru": "Акционеры «Татнефти» утвердили дивиденды за третий квартал 2026 года",
 "co": [
@@ -63,13 +567,14 @@
 "src": "Neftegaz.RU",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWThHeFp6N0hiV1ZIYWpvRER3RnFSMmZvZ2xvelUzUVpKU3dIN2d3WlplN1U3RWtUV1NwM2l6aFVpa0RPNEpDbUdYQm1hS1cxQjY2VGFiYUxCQWdtRzFEREVwbUR4eEFtSF9vQ1dWNFNDQjlhTkMyVFpoMjJVSDdDN285MVkwY0pldjQ0SlR6Q21RQ28wOGxabW1YY3BiaUFsQ3BvWEhUREFQVVkzWXRr?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-c0fe1ecd",
 "d": "2026-12-29",
 "cat": "market",
-"t": "«Газпром нефть» увеличивает количество АЗС с форматом самообслуживания в Санкт-Петербурге",
+"t": "Gazprom Neft đang tăng số lượng trạm xăng có hình thức tự phục vụ ở St. Petersburg",
 "s": "",
 "ru": "«Газпром нефть» увеличивает количество АЗС с форматом самообслуживания в Санкт-Петербурге",
 "co": [
@@ -79,13 +584,14 @@
 "src": "Мойка78.ру",
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbk5QUVRYY0VSZHNVWTJDOFNxRTdIcXdYQUNpZk5wa1dZbWZfSDBoR09keVFjX1k1SjFpSERqcEdRcVhCRjVQaHBTNlc3X3JKSmFKdVBSMkRYMHduNXNpNzBOQ1p1OVRQN3d3Z1RmamJMSkdTVURpNkVkRDBxbHl0M09CTXc0dDBKNHUzTGlnVGVKc2N0bEpEeWJFNWRlRFk2ZkNHMXJtOGVITkRRVTdqOGFEOVp2ZVZ2MGF6elpjSE1JWGNaY2N4RmRMVHZiN2s?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-a0843a40",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Континентальный шельф даёт менее 10% российской добычи углеводородов",
+"t": "Thềm lục địa chiếm chưa đến 10% sản lượng hydrocarbon của Nga",
 "s": "",
 "ru": "Континентальный шельф даёт менее 10% российской добычи углеводородов",
 "co": [],
@@ -93,13 +599,14 @@
 "src": "www1.ru",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkIzZm9KZWtRdkd5ZGR6ZTZFNnhRbU9saTNyRUdrcmt1UmJUd3hFRVFCcTVaYWhtSkstMXE2N2RKeWNlZXBRa0ZIVjFpTkd2N3Rxd0hBZjVDcWZjVnoya2xqc2FLOXNwWmR2bGJjSFpIa3l5VThwLTlMWVJiRElMZVpwbWFVaEZxWmpGYWR4MWRXTTQ5dktib3hSOUVfR3B1bEJrS9IBqgFBVV95cUxOcmtpTkZxRDFzaVhieUFuWlR0Vkp0UHBHX3E5ejY3UjBOVWhyNTY3ODNPQXRSdWhpcGhVcDVZeVNCdmtQLTgtWmV0S2NiUmNfMFFIblR6dVhJWmgxTWJpSXUwN05kaEc0TzRWSlhlZDNEaExETTVSWGl0MjBQVlh0MS1MaHVCVWplRzBpX2Q2Qkd0clg2bE82RHVBanhlaDMzUFdyUU96TV9oQQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-fc49e3e0",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Освоение Арктики требует новой экономической модели недропользования",
+"t": "Sự phát triển của Bắc Cực đòi hỏi một mô hình kinh tế mới để sử dụng lòng đất",
 "s": "",
 "ru": "Освоение Арктики требует новой экономической модели недропользования",
 "co": [],
@@ -107,13 +614,14 @@
 "src": "gosrf",
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVU9yQnljbnVTNHZncVM1TWVWOVoybzl2TmZNQTJDMXhRalJHa0xZWTJVQ0pKUTFGZVpjd0Jjem1Bck8wUWpyYmg2QXNqeVhQODc1YjNqSDFqMHZLMVZSVWZvMU5OTzhFcnJzdVN5SjlSYUJWVDNFSUx6bWZINUtodHZhRFhyNDR5LUxHUVdyQVotUU5s?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-0c8c0df6",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Французская TotalEnergies перенаправит поставки газа из России в третьи страны",
+"t": "TotalEnergies của Pháp sẽ chuyển hướng cung cấp khí đốt từ Nga sang nước thứ ba",
 "s": "",
 "ru": "Французская TotalEnergies перенаправит поставки газа из России в третьи страны",
 "co": [],
@@ -121,13 +629,14 @@
 "src": "prospect.com.ru",
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbDZRaWRkc0NGOWZzWTZmVVQxSEd5LUpxSExMYWtQcEk0TUJ4dk8yTXB0eVhuU1NndEZlTl84dUNFd01sN19aYlFXMVpNakNkaU9KTndJRnRkUTM3LV9EVTVuVncwUFNuNVhsUW45MlNiTzR3ZnpBUVUwczY5cHpHdWdwTHVuUXhhcThOUVJoVUxnQkNzMDlJQkx2ak5adERyeEdvdk5kZ1gxangzQUI4Nk4wbjZIdGx1ekFqYVZn?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-484c19b6",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Российская нефть Urals подешевела почти вдвое относительно мирового ценового ориентира",
+"t": "Dầu Urals của Nga giảm giá gần một nửa so với giá thế giới",
 "s": "",
 "ru": "Российская нефть Urals подешевела почти вдвое относительно мирового ценового ориентира",
 "co": [],
@@ -135,13 +644,14 @@
 "src": "TKS.RU",
 "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQlhXR3BXbHI0NEo2YmVhRFVJMUZtbXQtclN1X0tUbENzQ1pISENCM0dwQ2Z6UGZxbUlYdEQ4XzllVkk4SF9nNGxuczMzQWIxMVBnWngxcldMRGo1SHBGUGlCWUZseE1UYkFab3NHRnJGUzNkMlp5UjVVcW5pelpITWFXSWp0UFQ4MnRYcmp0Nks3cGE5TWZHdVBZUHFQV0I0bTdqUDZUVDZseFhscVNhazRQdlVNTEZ2RzdiWFJYUUFuR2pkRkNvZ2lBd0dTdw?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-3eac0b7d",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Минприроды: На шельфе России за год добыли 20 млн тонн нефти",
+"t": "Bộ Tài nguyên: 20 triệu tấn dầu được sản xuất trên thềm Nga trong một năm",
 "s": "",
 "ru": "Минприроды: На шельфе России за год добыли 20 млн тонн нефти",
 "co": [
@@ -151,13 +661,14 @@
 "src": "oilcapital.ru",
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2k1MmtOZjhoOUFuMDNUS3ZQaG9qVmk4MWxsaVVZR3FlaEItSTF3OEoxVTFKeHA0VlVoNnR0MTJyS1V3Ujd2RzlsOTFGSUJ1VXl4Zk5rNEpsRkRGSW83R0NLZkpXVHVJVlBCY3B3ZlNmLXpwWWtSWnR6MnN3a3ZKR0RSdG9icnpMOERWT0ZaMmlsUGJkbkVxd1phSGIzcXpMU2pDUXRBLWk?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-ce8d4c79",
 "d": "2026-12-29",
 "cat": "market",
-"t": "🔥 Главный итог года - Россия теряет рынок нефти! Увы😔",
+"t": "🔥 Kết quả chính của năm là Nga mất thị trường dầu mỏ! Than ôi😔",
 "s": "",
 "ru": "🔥 Главный итог года - Россия теряет рынок нефти! Увы😔",
 "co": [],
@@ -165,13 +676,14 @@
 "src": "Smart-Lab",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMXViQklSc0RKWDI3U0ZtNC1ldW1mcVRoUXFiM0pCRFg0bmlhQy10UzR3Nk0xU3RaU24xNXY5VmNZYm16Q19Sd2FOWEh0dw?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-92eff437",
 "d": "2026-12-29",
 "cat": "market",
-"t": "В РФ заложили низкую цену на нефть в бюджет: эксперт объяснил, к чему готовится Кремль",
+"t": "Liên bang Nga đã đưa giá dầu thấp vào ngân sách: chuyên gia giải thích Điện Kremlin đang chuẩn bị gì",
 "s": "",
 "ru": "В РФ заложили низкую цену на нефть в бюджет: эксперт объяснил, к чему готовится Кремль",
 "co": [],
@@ -179,13 +691,14 @@
 "src": "РБК-Україна",
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHZ6Umh4dVkwaENXaW1BSXdaMDRFMlB2eEVXRVY4LUVUZlpxOXZMVlRFRTRkNFlIRVgxYWx6Y3FRUzV5Z1RCdzlSbmpnaTluRkhVcHNYRHZCN29ENzJjc3lnbnkzcVVvcEVkekxLS2tQUnZIb2xCT2ZTTUpUTTFGSzVaNTNNN1RvUXhMeDlxLTFCaVXSAZgBQVVfeXFMTWlHMWhReFpXOGtCQVFhN2FicDByMWk1d2dCSkpnbzM5bms5aVlsQ0psUGVyWDdDcnc0cml0cVdGN2luc0lDSGkzVzNadjFiWEhicjRiZXc1Mm93ZXNvRTlIY0JxRFlkSTk4VFRZZlJORlE3dkV3cV9IREVSaWRkejdJcGxlckdzZGFubEM1NGN1bnhlVlFWSTQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-6122603d",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Цена российской нефти впервые за полгода упала ниже $50 за баррель",
+"t": "Giá dầu Nga giảm xuống dưới 50 USD/thùng lần đầu tiên sau 6 tháng",
 "s": "",
 "ru": "Цена российской нефти впервые за полгода упала ниже $50 за баррель",
 "co": [],
@@ -193,13 +706,14 @@
 "src": "Русская служба The Moscow Times",
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTBEUXV6NHQxaFJ1OTRlaGZtN0stRmI2ZGlOSVI2dVI0QTl2Yjl4dE9qZkZGd0JfWGMxVDlteEJ4YVFYbE5UNXpFdzk2T1lqNmJieDRvTTA2bTY3aGh5MU1BTTV2dEZlVVZZRzMtbVJ5SXBDUGhydVB2YllBaDhlUEQ1SkIwaUp3dEMtem96ZW9LODA5bG1BS1JmeGNGQ245VXhOeXI1ZGV0aHV5bnN3RWZqQlY?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-5fafd037",
 "d": "2026-12-29",
 "cat": "sanctions",
-"t": "Российский газ в Германии: Кречмер призвал возобновить поставки энергоносителей из России",
+"t": "Khí đốt của Nga ở Đức: Kretschmer kêu gọi nối lại nguồn cung cấp năng lượng từ Nga",
 "s": "",
 "ru": "Российский газ в Германии: Кречмер призвал возобновить поставки энергоносителей из России",
 "co": [],
@@ -207,13 +721,14 @@
 "src": "Финансы Mail",
 "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm9PTjlJcnZCS19WMjN6MjZYX1p0Q2d3NEhVZ3QxdUpfUEppenJVS0RKbDZmMDVSZGp2bmFVLWM5OVpKRGo3RHVOTTRKWUJOLU9hclVkMHQwVnlCSU5vNks4T3lxOWFaZzBoWDB6WVRxdnJnbFRWQ3h0M0Fob0ZGZEg0UWlvLUxfaTBzcDg3ODJCNF9jWUhEWnlqSmZQQQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-58c5b2ac",
 "d": "2026-12-29",
 "cat": "sanctions",
-"t": "Нефть и газ Каспия не идут в ЕС с антироссийскими санкциями: Лондон дал исключения",
+"t": "Dầu khí Caspian không đến EU với các lệnh trừng phạt chống Nga: London chấp nhận ngoại lệ",
 "s": "",
 "ru": "Нефть и газ Каспия не идут в ЕС с антироссийскими санкциями: Лондон дал исключения",
 "co": [],
@@ -221,13 +736,14 @@
 "src": "EADaily",
 "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdEh3cXR6Uk04X0pyZUVYOWF5R1poUjQzRzN2dzVlMmFRcUMydThRQl9TXzFDSF9jekhkSm1fcmZHZ3RJY0psUkMtekVGeVVGSGlNVnYzelZTcUVCLS1aVlptVEx0YU5xckZTbnYzUWVjS1g1c0tJZmRROEVYQ21QTFlWUmoxVlhXcWo4cml2YnptdmQzWl8wdG1FbFNwbFFzY0VDbXBqc1N3eTFnSEFHbUNGYlpXT1J3WXdXMDY4NW9Wd9IBxgFBVV95cUxPVEdSNlg1OGdVMS1vaERvTERSX2lsOWlGcF82MnNRelpkLUwwWXEwMWI2NVdkUVJtX2NZZlRpX0VpM0l0OXFsVmVmTDVPSVJOZVNnWmZxWjNwZEJyRWJoWVNCaHl2aTlvM2N3M2ZEMjh2aXRFNnhHS1k4Y2l0SDNFREhOTXMyWTBOdkRETElMUS1hTDZaLXI2SXNJT1ZqV3FnMTgwNUxORUhTVkswME15TEY3cVlDUU9rQWxDSmJjbFZiR2NDcHc?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-f3e6bee6",
 "d": "2026-12-29",
 "cat": "sanctions",
-"t": "«Каждый цент пойдет на войну»: в Германии призвали вернуть российскую нефть и газ",
+"t": "“Từng xu sẽ dành cho chiến tranh”: Đức kêu gọi trả lại dầu khí Nga",
 "s": "",
 "ru": "«Каждый цент пойдет на войну»: в Германии призвали вернуть российскую нефть и газ",
 "co": [],
@@ -235,13 +751,14 @@
 "src": "ТСН",
 "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNSc0lxRElRb1Fmek9XS1RKZHJuZmZNSUxFSExxTXdRMHpNWEVsVlhtLUM3cXhVNWVuVU9IMGhVekdRM3BQcGNyS2NyRHFnRGhaTDVrcTRtb19WYmpJX3dMaHFnT3dYUlBqZjc4RXRzSFRXWHBKbksxV1hFZWlTRFdUN2QtRFdMck9yYk5mY1ZTZXpqeVUxTlA2WG5WRkY4UFJJbG9qNlN0andnQ1ZEUUpEZG5WQdIBuwFBVV95cUxQNjJjV2YxVE9tR2NNTnN1NElLUUdlUkJ4aFB3SlJ0LTFNNVhfLW5sUWJpcTJDWHhqckFEWHM4VFo4MmVHTjdLNy11b2JEZTQyY0wyWEFJRFNKUXlnYk9DMUlmTllrWjQ4V01RMGZ4T0lUTzZMVEJ1YlBUVmlxZ1ZidDhCWVJVeUZkcDZFMGw5ei1PazFpWTRNeHBtSFV3cExvUmVWOGx2UUZuekpUb3JucnlsOFR6ank3Tk1J?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-0fb013d8",
 "d": "2026-12-29",
 "cat": "sanctions",
-"t": "Премьер-министр Саксонии Кречмер предложил возобновить поставки российского газа и нефти в Германию",
+"t": "Thủ tướng Saxony Kretschmer đề xuất nối lại nguồn cung cấp khí đốt và dầu của Nga cho Đức",
 "s": "",
 "ru": "Премьер-министр Саксонии Кречмер предложил возобновить поставки российского газа и нефти в Германию",
 "co": [],
@@ -249,13 +766,14 @@
 "src": "Цензор.НЕТ",
 "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWE9SbldGU3ptTFNHeWk1emtxSWpyNWY4Y09RRl9tWm9obVpfUGZDOXM1YXdBbDNRN0h2ZUY4dXUwd0c4U0FHemdjclhJQXZ3OFFxMEVVUTVjM0Z3TzEyeDVEWGhiTHVGX3J4M0ZreFA5REp2VHlFSEstcXAzMlBuUUZCdnVqTHJIYzlMZlBneHNIRHBUeEJPR2lRajNkMjE5Vlg4clkwZ3lHNVdqcGdHZnBxY0o4UDB1emsydlhxMVN3RWh3Y2puYlNCLUs2cWNK?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-9e6f9506",
 "d": "2026-12-29",
 "cat": "market",
-"t": "Urals с рекордной скидкой, новый срок давности за отмывание, Трамп под ударом за Кубу",
+"t": "Urals giảm giá kỷ lục, thời hiệu mới về rửa tiền, Trump bị tấn công vì Cuba",
 "s": "",
 "ru": "Urals с рекордной скидкой, новый срок давности за отмывание, Трамп под ударом за Кубу",
 "co": [],
@@ -263,13 +781,14 @@
 "src": "The Bell",
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1g0cjJkMGtfNEtXeVlSampuN0hjbXpsMWRaZWxHUkJsdUlkRjdNODBqNVg1aGstdGpIdDBrLTBfeGhkbzZoaFJuUTJRR0h0TklGM0J4cEYyUnlEYjBGeWVrWWJtWldfZ0h5RnhyZFJrWFFmdzZKYnFyU08wUUV2LUlRRXFUbkNSejBEN0F4djJNTHAzakhZWHNITlltNm9kRVl5OQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-29-2c2ea9d0",
 "d": "2026-12-29",
 "cat": "sanctions",
-"t": "Запрет ЕС вступает в силу, а TotalEnergies остается: что будет с газом «Ямала»",
+"t": "Lệnh cấm của EU có hiệu lực, nhưng TotalEnergies vẫn còn: điều gì sẽ xảy ra với khí Yamal",
 "s": "",
 "ru": "Запрет ЕС вступает в силу, а TotalEnergies остается: что будет с газом «Ямала»",
 "co": [],
@@ -277,13 +796,74 @@
 "src": "newizv.ru",
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSjZqbjJRb3B0Y2NFNEJlRjJGVFpDa25ieWlkTVc1cUREdFkyS3lxSWFvb1pBSXhGdnhTREFKWmI2SWVEZ3ZOZ3dQNHJNOU1Nc0Z3MTFxYTNsWlNZd2VZR2QwRmVqbHBBdHMyNjhiZ1Y3bk9UX0xwMnRPQkVfUGhyZmJ2S2tmNE4tdGZRVHdwbkd3SzRmaHJDN0tVWnpUZ19oSTlIMWt1MUlYcy1HQ1o3akJGdnlFMlNWWVE?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
+},
+{
+"id": "2026-12-28-049040ca",
+"d": "2026-12-28",
+"cat": "policy",
+"t": "A. Novak tổng kết kết quả năm 2026: Thị trường nhiên liệu, xuất khẩu năng lượng và triển vọng kinh tế Nga",
+"s": "",
+"ru": "А. Новак подвел итоги 2026 г.: Топливный рынок, экспорт энергоресурсов и перспективы российской экономики",
+"co": [],
+"reg": "",
+"src": "Neftegaz.RU",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYzlEbDU2ZnFjaEpxd2VhdlhaUHBIajFTT2VjZXpuNE41YmtOcW1GR3pCSHFvZC05bmpQd3Q2b3BYclpXRVpVWDYtX3lKQVAxck1falN6dG9GODBTWXlYeWVNU3BPamM5dVQtQlUzUUFTaUVRbTNuWFNZeHlHaFJmNzhxRHJ6cWlnT2RXTFVxaklaRHRxMUswUkpyYVJaNTlUZnVYdVJfQ1lsOHdZTlpfNVFkSW9sTTFCT3ppcGxtYWlOTEVDZi1abGlnWDJQT3IwcGU3XzI1dw?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-28-13f622a9",
+"d": "2026-12-28",
+"cat": "ma",
+"t": "Việc xây dựng kho cảng LNG với công suất 3 triệu tấn/năm đã bắt đầu ở Việt Nam.",
+"s": "",
+"ru": "Во Вьетнаме началось строительство СПГ-терминала мощностью три млн тонн в год",
+"co": [],
+"reg": "",
+"src": "Neftegaz.RU",
+"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUjU1MHFKN2xIWmZEcDQzNTVobUlyRUNZNnhNdmZ2MkNFTmh5X3dXYkduTjhEWVFkT1QyZzNLQnk4VGtoSjMxa1NzTzFzQU1ibnAxaDRxUDlIQUZxYXNIS0FSMnoxYlVXaGpqandCbXl0SWNrUURrWFkzM3V4NGdCS0JNZXk0VmNOcV9ZLV9MRlY2M05XQzY1Nnl2SDJhUmtGcDVXMmg2RTZzS1FiME1hSHBzTXFOdEhpUjIxblFQekVIMmpaYXJKcXF3RXNsWUtOUzNCUXlBcnA?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-28-08f04fe8",
+"d": "2026-12-28",
+"cat": "policy",
+"t": "Novak: Nga sẽ chuyển hướng LNG sang các thị trường khác sau lệnh cấm nhập khẩu của EU",
+"s": "",
+"ru": "Новак: РФ перенаправит СПГ на другие рынки после запрета ЕС на импорт",
+"co": [],
+"reg": "",
+"src": "Русская служба The Moscow Times",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSEJfU1FBdmhQNVVPeWxlWWJzVFQyWVVwakFvRU80dERUSnJIMEM0M2JFQnpheTlqbjhTWi1NNW4xWHJ0ajVDNHNYT1NfamlZbUM2RXpqNVl2NmhKbWNVN09KWm81ZWQtNElSMVoxSmNmR3c5TEs3T1E5UWtwUFIwMC1La19OTnFIUFNfR2FNbzlEaHZKeHU3Nld5bkJRY09hOG1jbi1zY3Q5cmppNHRxNWdHcXhCcXlJ?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
+},
+{
+"id": "2026-12-28-a05eac7a",
+"d": "2026-12-28",
+"cat": "market",
+"t": "Tổ hợp robot đầu tiên của Nga để thăm dò lòng đất được tạo ra ở Tyumen",
+"s": "",
+"ru": "В Тюмени создали первый в России роботизированный комплекс для изучения недр",
+"co": [],
+"reg": "Tyumen",
+"src": "Наука Mail",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUZYSzZlOUtnZUpSeUdUX3pXeHlnREhvSXJBbkFhbkY5ekdwcHBacHNGNENCckg3NjB3WXZHNEpSQ2hka3NSdUhPMjVSVEJLLW9ZeDN5S1E5T2w2alk0dko1YU1xOGlHcnRRYW41QWxQWkliRHkzLWhGWXBpbEx5MFdNWHBxanQycDlEdnhxT3pNR01aSVY4NmhDVDJLWkV1RUhzaWhndk1PSU81WFlUakgyZTF3Qm9pUFVZ?oc=5",
+"auto": true,
+"added": "2026-12-30T15:18:07+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-c3abba51",
 "d": "2026-12-28",
 "cat": "market",
-"t": "Китай и Индия покупают 80% морского экспорта российской нефти. Почему Россия не нашла новых рынков",
+"t": "Trung Quốc và Ấn Độ mua 80% lượng dầu xuất khẩu bằng đường biển của Nga Tại sao Nga chưa tìm được thị trường mới",
 "s": "",
 "ru": "Китай и Индия покупают 80% морского экспорта российской нефти. Почему Россия не нашла новых рынков",
 "co": [],
@@ -291,13 +871,14 @@
 "src": "Forbes.ua",
 "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbFJPVnlDY0hQTU8yeU9WaEJ4OFhhR0JmcHBub0JaOVhURWVuYUNxRHdYckdJTDMwbVc2VlFidnJRUTJJWlBWdVU1dHYwR3EwN2xLZW1wMnlJMGNKU1ZvdlREWEltbHVWUFZtRGdrNFRnZUNWWTJuRzhFRE9lV0hnZk1nOWZBcE9acHEtRTFKTVYtOW9rRGlFNWxVMm5DcVppMHZIdkVBdnNWaHNZTnQ0WV9JWXFudlc3azF2Q1NJenJQSnBpcXp4ZzRuYl9ydWpONFJrY1pzZUVEcGtRNXkxd3hSaWI4SUxC?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-72f99547",
 "d": "2026-12-28",
 "cat": "market",
-"t": "«Газпром нефть» помогает научным стартапам доходить до реального производства",
+"t": "Gazprom Neft giúp các công ty khởi nghiệp khoa học đạt được sản lượng thực sự",
 "s": "",
 "ru": "«Газпром нефть» помогает научным стартапам доходить до реального производства",
 "co": [
@@ -307,13 +888,14 @@
 "src": "yamal1.ru",
 "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTVQwbVpVaWVETm5OSkhFUGJvYjFTUEFQR1FYWXFEWFRlZEtSbUNVcmVsUW4wY2lNQTdPVDYxQi16bFg2WXpBa2ZqRTVwVHM2VXJtQUtsMnk0c0JFMGpveS15TmJSbWNYYWlYNDd1d0t1clY4VTdydWk2M29MalhsSjF4c2YtQW10ZWpzdG5oUEg0M3ZOeVJiaEJwNlFkdWx1NUpjb2tMZlJFOHFTa3cya2lB?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-d635a946",
 "d": "2026-12-28",
 "cat": "market",
-"t": "Роснефть. Боковик в границах 313–320 — Технический анализ на БКС Экспресс, 28.12.2026",
+"t": "Rosneft. Đi ngang trong khoảng 313–320 — Phân tích kỹ thuật trên BCS Express, 28/12/2026",
 "s": "",
 "ru": "Роснефть. Боковик в границах 313–320 — Технический анализ на БКС Экспресс, 28.12.2026",
 "co": [
@@ -323,13 +905,14 @@
 "src": "БКС Экспресс",
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGSEFTaC1FbVZ4M1RmZmo4NzlyUmxqVTlyeHpBUzFJTmZMQ1p3SVlkOGNfRHNma29QNERlYXFmT0tKd0daVGEySU1JZDZqR0I2dVpkd1hlNjg5UQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-5ab966d3",
 "d": "2026-12-28",
 "cat": "market",
-"t": "Акционеры «Татнефти» утвердили дивиденды почти на 150 миллиардов – примерно втрое больше, чем год назад",
+"t": "Cổ đông Tatneft thông qua mức cổ tức gần 150 tỷ đồng - gấp gần 3 lần so với một năm trước",
 "s": "",
 "ru": "Акционеры «Татнефти» утвердили дивиденды почти на 150 миллиардов – примерно втрое больше, чем год назад",
 "co": [
@@ -339,13 +922,14 @@
 "src": "БИЗНЕС Online — Новости Казани",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00bXE0TXBlSEY0b2pabEhqcGxOMjNnY1VyR0gwUEV2SW4yd3NwUUY0VmhvclpLNXRvek9OTUdWYk1pZjdyTW5ESmNoSi12QWRPQWtRbdIBU0FVX3lxTFAxYkdtS1AwYkxueWxpT1NHZXFuRHlObkhqaGhpVWRMa2xkaklXTGItOHI0RjNFZTB0Um1ZNFZfSGVGaTUzZXprNzZvUjZVTkZSenRv?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-3a5fd911",
 "d": "2026-12-28",
 "cat": "market",
-"t": "Нефть, металлургия, сборка «Патриотов» и другие инвестиции. Крупнейшие проекты России на Кубе могут быть под угрозой?",
+"t": "Dầu mỏ, luyện kim, lắp ráp \"Những người yêu nước\" và các khoản đầu tư khác. Các dự án lớn nhất của Nga ở Cuba có thể bị đe dọa?",
 "s": "",
 "ru": "Нефть, металлургия, сборка «Патриотов» и другие инвестиции. Крупнейшие проекты России на Кубе могут быть под угрозой?",
 "co": [],
@@ -353,13 +937,14 @@
 "src": "Daily Storm",
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaHQtcHUtTnRUZll0SkVzUGZCc2dQbzVxWTVnWUl0SmFRUlgwOTBPZnFuQjhYVXpZSW0xZGFLLWdLS1o2UXBRU3pEMGtKQjRjeDRJazhScmtUWUEwbm5zX1ZkR1pieXk2RFRSbWJNbjFCbnJWUHlZUEQyOC1iUjZVS19YZldqMzNGTHhVSkF4RW52SllfeDJ2M0Rld0N0N2lEc3lqRzdub2Vab2c4VHZNMmR6a0xQRktSVUZUejNYY2JJYU5mbVF1OFA5ZGxIVHhxNm9VazBxTUw4Y2c?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-1cd3a77b",
 "d": "2026-12-28",
 "cat": "market",
-"t": "Словакия нарастила закупки российского газа и нефти почти на треть. При чём здесь иск к Еврокомиссии",
+"t": "Slovakia đã tăng gần 1/3 lượng mua khí đốt và dầu của Nga. Điều này có liên quan gì đến vụ kiện chống lại Ủy ban Châu Âu?",
 "s": "",
 "ru": "Словакия нарастила закупки российского газа и нефти почти на треть. При чём здесь иск к Еврокомиссии",
 "co": [],
@@ -367,13 +952,14 @@
 "src": "prospect.com.ru",
 "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTjYyYWNMLTJqekE4UlVNZHJKUXhKb193dDNXYXhaQXN4UHk3RUxUdDU2c3RXbWl6Q3AxaDl2M3lwLUxYbFpDaWRTaHYxX2JveTJCeXVwaDRVMkZ2ZDNaMW5ORGlxODhKRTZvekRpWWFTZDlRdXJmZGpVN1QzY3k1OV9VOGNfeDBpM01xbW54WE9remc2VTRmd3E4VG1Bd3BXMXgxckRGTG5iM0t5R0hXQzZJTDNwdm5ZRVBSZWNmM1FJdm9tYW1FOV9ZVWN3QkJwMmlrdmRYVGdQUQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-bf83f630",
 "d": "2026-12-28",
 "cat": "sanctions",
-"t": "Роберт Фицо сообщил Путину, что Братислава должна уважать решение Евросоюза отказаться от газа из России",
+"t": "Robert Fico nói với Putin rằng Bratislava phải tôn trọng quyết định của EU từ chối khí đốt từ Nga",
 "s": "",
 "ru": "Роберт Фицо сообщил Путину, что Братислава должна уважать решение Евросоюза отказаться от газа из России",
 "co": [],
@@ -381,13 +967,14 @@
 "src": "DW.com",
 "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2RLNzY0dDhTOXRtallVdDBtYUZNQ2ZmemNtTHIwYU5paGFwelBaUTJOS1JVbVJ3bmxDVG5zQXo1Y05MUXk0VEdHMGl5NjNEWnRNNFlzRjNCR21pUXBqb1pJaFFJaklfUERnVUszTnl1dEV6QUpncHA1WmNsWGRCamdEY21CSVIyT2ctLWVIdWhCQkU2N1pzRExFcUtHUjY10gGgAUFVX3lxTE0tTFZMbGtkOWlCNGFIUFRmTzdTTVFMRTJtWDR2bkc4S2xNVTJYa3JlcEpXQXNjRUw1dGFTOWR4dF83QzBUYVZPM1RZVkloRFNGN0tnTjNCZG9iLTNxSzdMZk1FZ2FnSklnMEptQ1RHTHF1M1dpY2pra0hpeFlnSEp1aUlUdUJRU25HdFhHNmwwbF9qWFRUbFZZU2xCanBxcm0?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-f922e2d1",
 "d": "2026-12-28",
 "cat": "sanctions",
-"t": "Россия не смогла найти крупных покупателей нефти за пределами Китая и Индии",
+"t": "Nga không thể tìm được khách hàng mua dầu lớn ngoài Trung Quốc và Ấn Độ",
 "s": "",
 "ru": "Россия не смогла найти крупных покупателей нефти за пределами Китая и Индии",
 "co": [],
@@ -395,7 +982,8 @@
 "src": "ProFinance.Ru",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUm5TekdUNl9qWkl5dmtUSGNMUEc4TWNmR3ZWc3I4VG5ySlFPUFFGRDBKdWo4WVJsQUVnV1phNGp5d1NkdzNrTWhmc21HSWhhSXh5b0hnVkRlS0Vwc1I5S3NSWURya2tfMTliZWMxZUx3Q1FKNGJjbVpsTkpqQmN1N3JkdWVDQmRGVGR6X1RJQ0hmanQtZUFhY2JEVjdzbmNLMXc?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-28-7c14e495",
@@ -798,7 +1386,7 @@
 "id": "2026-12-27-3640d063",
 "d": "2026-12-27",
 "cat": "sanctions",
-"t": "Премьер-министр Саксонии Михаэль Кречмер призвал Германию возобновить закупки газа и нефти у России, поскольку введенные против Москвы санкции наносят серьезный... 2026",
+"t": "Thủ tướng Saxony Michael Kretschmer kêu gọi Đức tiếp tục mua khí đốt và dầu từ Nga, vì các lệnh trừng phạt áp đặt lên Moscow đang gây ra... 2026",
 "s": "",
 "ru": "Премьер-министр Саксонии Михаэль Кречмер призвал Германию возобновить закупки газа и нефти у России, поскольку введенные против Москвы санкции наносят серьезный... 2026",
 "co": [],
@@ -806,7 +1394,8 @@
 "src": "ВКонтакте",
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fVW44X2s1R1BfYU9OakxtaV9uOWpjX2xvZHRyTndkNlF0YmdwcHBqVlAzUEd3ZGxDN3B4N05helVrQTF0eWMxT3dvMA?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-27-3ddaddbb",
@@ -981,7 +1570,7 @@
 "id": "2026-12-26-548018ca",
 "d": "2026-12-26",
 "cat": "market",
-"t": "Теханализ Сургутнефтегаз преф: путь к нижней границе 40,5–41 рублей (26 декабря 2026 г.)",
+"t": "Phân tích kỹ thuật của Surgutneftegaz Pref: đường dẫn đến giới hạn dưới 40,5–41 rúp (26 tháng 12 năm 2026)",
 "s": "",
 "ru": "Теханализ Сургутнефтегаз преф: путь к нижней границе 40,5–41 рублей (26 декабря 2026 г.)",
 "co": [
@@ -991,7 +1580,8 @@
 "src": "M O N D I A R A",
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCekJ5SnN1MUFpMGVLdHZPOHVhVm55ZXM0Vnh6VzFCZkFvQzg5LVlJZVRJSFJSa2puVVNDVU5lZnRBa2Nvamp1UnJZT1dHSnFWUEJsUEFpYUR1M01SVUtfSjEySQ?oc=5",
 "auto": true,
-"added": "2026-12-29T16:06:04+03:00"
+"added": "2026-12-29T16:06:04+03:00",
+"tv": true
 },
 {
 "id": "2026-12-26-5df97d1a",
